@@ -402,53 +402,59 @@ def create_block(name, size, pos, color, material, parent):
     return part
 
 def create_tower(parent, pos):
-    # Base
-    create_block("TowerBase", (15, 40, 15), pos, (0.3, 0.3, 0.3), "Cobblestone", parent)
+    # Base - Light Stone/Concrete instead of dark Cobblestone
+    create_block("TowerBase", (15, 40, 15), pos, (0.7, 0.7, 0.75), "Slate", parent)
     # Battlements
-    top_y = pos[1] + 20 + 2 # pos is center, so height/2 + offset
-    # Top Platform
-    create_block("TowerTop", (17, 2, 17), (pos[0], top_y, pos[2]), (0.25, 0.25, 0.25), "Concrete", parent)
-    # Merlons (small blocks on top)
+    top_y = pos[1] + 20 + 2
+    # Top Platform - Slightly darker Grey
+    create_block("TowerTop", (17, 2, 17), (pos[0], top_y, pos[2]), (0.5, 0.5, 0.55), "Concrete", parent)
+    # Merlons
     for dx in [-7, 0, 7]:
         for dz in [-7, 0, 7]:
             if dx == 0 and dz == 0: continue
-            create_block("Merlon", (2, 3, 2), (pos[0]+dx, top_y+2.5, pos[2]+dz), (0.2, 0.2, 0.2), "Concrete", parent)
+            create_block("Merlon", (2, 3, 2), (pos[0]+dx, top_y+2.5, pos[2]+dz), (0.4, 0.4, 0.45), "Concrete", parent)
 
 def create_tree(parent, pos):
-    # Trunk
-    trunk_h = random.randint(8, 14)
-    create_block("Trunk", (2, trunk_h, 2), (pos[0], trunk_h/2, pos[2]), (0.4, 0.25, 0.1), "Wood", parent)
-    # Leaves (2-3 blocks)
+    # Trunk - Darker Brown
+    trunk_h = random.randint(10, 16)
+    create_block("Trunk", (2, trunk_h, 2), (pos[0], trunk_h/2, pos[2]), (0.35, 0.2, 0.1), "Wood", parent)
+    # Leaves - Vibrant Green, varied
     leaves_y = trunk_h - 2
     for _ in range(3):
-        size = random.randint(6, 10)
-        create_block("Leaves", (size, size/2, size), (pos[0], leaves_y, pos[2]), (0.1, 0.4, 0.1), "Grass", parent)
+        size = random.randint(8, 12)
+        # Randomize green slightly
+        g = random.uniform(0.5, 0.8)
+        color = (0.1, g, 0.1)
+        create_block("Leaves", (size, size/2, size), (pos[0], leaves_y, pos[2]), color, "Grass", parent)
         leaves_y += size/2.5
 
 def create_house(parent, pos):
+    # Randomize Wall Color/Material
+    wall_mats = ["Brick", "Cobblestone", "WoodPlanks", "Slate"]
+    wall_colors = [(0.8, 0.4, 0.4), (0.6, 0.6, 0.6), (0.7, 0.5, 0.3), (0.4, 0.4, 0.5)] # RedBrick, Grey, Wood, BlueSlate
+    idx = random.randint(0, 3)
+
     # Main Cube
-    create_block("HouseBody", (15, 12, 15), (pos[0], 6, pos[2]), (0.6, 0.5, 0.4), "WoodPlanks", parent)
-    # Roof (Pyramid approx with wedges? No, using Part for simplicity: Triangle Prism is WedgePart)
-    # Let's use a WedgePart
+    create_block("HouseBody", (15, 12, 15), (pos[0], 6, pos[2]), wall_colors[idx], wall_mats[idx], parent)
+
+    # Roof - Contrast Color (Dark Grey or Red)
+    roof_color = (0.2, 0.2, 0.25) if idx != 1 else (0.5, 0.2, 0.2)
+
     wedge1 = RobloxItem("WedgePart", "Roof1", {
         "Size": ("Vector3", (15, 6, 7.5)), # X, Y, Z
         "Position": ("Vector3", (pos[0], 12+3, pos[2] + 3.75)), # Offset Z
         "Anchored": ("Bool", True),
-        "Color3": ("Color3", (0.3, 0.1, 0.1)),
+        "Color3": ("Color3", roof_color),
         "Material": ("String", "Slate"),
         "Rotation": ("Vector3", (0, 0, 0)) # Default
     })
-    # To make a proper roof we need 2 wedges back to back.
-    # Rotating via properties in XML without CFrame matrix is tricky if Rotation property isn't respected by studio loader directly same way.
-    # But usually <Vector3 name="Rotation"> works in modern serialized files.
-    wedge1.properties["Rotation"] = ("Vector3", (0, 0, 0))
     parent.add_child(wedge1)
 
     wedge2 = RobloxItem("WedgePart", "Roof2", {
         "Size": ("Vector3", (15, 6, 7.5)),
         "Position": ("Vector3", (pos[0], 12+3, pos[2] - 3.75)),
         "Anchored": ("Bool", True),
-        "Color3": ("Color3", (0.3, 0.1, 0.1)),
+        "Color3": ("Color3", roof_color),
         "Material": ("String", "Slate"),
         "Rotation": ("Vector3", (0, 180, 0)) # Rotate 180 Y
     })
@@ -464,13 +470,13 @@ def generate_roblox_file():
         "FilteringEnabled": ("Bool", True)
     })
 
-    # Baseplate (Terrain Ground)
+    # Baseplate (Terrain Ground) - Lighter Green
     baseplate = RobloxItem("Part", "Ground", {
-        "Size": ("Vector3", (500, 2, 500)),
+        "Size": ("Vector3", (600, 2, 600)),
         "Position": ("Vector3", (0, -1, 0)),
         "Anchored": ("Bool", True),
         "Locked": ("Bool", True),
-        "Color3": ("Color3", (0.2, 0.35, 0.2)), # Darker Green
+        "Color3": ("Color3", (0.3, 0.6, 0.3)), # Vibrant Green
         "Material": ("String", "Grass")
     })
     workspace.add_child(baseplate)
@@ -478,6 +484,17 @@ def generate_roblox_file():
     # Folders
     map_folder = RobloxItem("Folder", "Map")
     workspace.add_child(map_folder)
+
+    # --- MOAT (Water) ---
+    # Create a blue ring around the castle (Square ring)
+    moat_positions = [
+        ((0, -0.8, 80), (200, 1, 40)), # N
+        ((0, -0.8, -80), (200, 1, 40)), # S
+        ((80, -0.8, 0), (40, 1, 120)), # E (gap fill)
+        ((-80, -0.8, 0), (40, 1, 120)) # W
+    ]
+    for i, (pos, size) in enumerate(moat_positions):
+        create_block(f"Moat_{i}", size, pos, (0, 0.4, 0.8), "Foil", map_folder).properties["Transparency"] = ("Float", 0.3)
 
     # --- CASTLE WALLS & TOWERS ---
     wall_len = 120
@@ -490,64 +507,67 @@ def generate_roblox_file():
     create_tower(map_folder, (-60, 20, 60))
     create_tower(map_folder, (-60, 20, -60))
 
-    # Walls
-    create_block("WallN", (wall_len, wall_h, wall_thick), (0, wall_h/2, 60), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
-    create_block("WallS", (wall_len, wall_h, wall_thick), (0, wall_h/2, -60), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
-    create_block("WallE", (wall_thick, wall_h, wall_len), (60, wall_h/2, 0), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
-    create_block("WallW", (wall_thick, wall_h, wall_len), (-60, wall_h/2, 0), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
+    # Walls - Light Stone
+    create_block("WallN", (wall_len, wall_h, wall_thick), (0, wall_h/2, 60), (0.6, 0.6, 0.65), "Slate", map_folder)
+    create_block("WallS", (wall_len, wall_h, wall_thick), (0, wall_h/2, -60), (0.6, 0.6, 0.65), "Slate", map_folder)
+    create_block("WallE", (wall_thick, wall_h, wall_len), (60, wall_h/2, 0), (0.6, 0.6, 0.65), "Slate", map_folder)
+    create_block("WallW", (wall_thick, wall_h, wall_len), (-60, wall_h/2, 0), (0.6, 0.6, 0.65), "Slate", map_folder)
+
+    # Bridge (Over Moat South)
+    create_block("Bridge", (20, 1, 50), (0, 0.5, 90), (0.5, 0.3, 0.2), "WoodPlanks", map_folder)
 
     # --- THRONE AREA (Central Hill) ---
-    # Create a stepped hill
-    create_block("Hill1", (50, 4, 50), (0, 2, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
-    create_block("Hill2", (40, 4, 40), (0, 6, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
-    create_block("Hill3", (30, 4, 30), (0, 10, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
+    # Create a stepped hill - Grey/Stone
+    create_block("Hill1", (50, 4, 50), (0, 2, 0), (0.4, 0.4, 0.45), "Slate", map_folder)
+    create_block("Hill2", (40, 4, 40), (0, 6, 0), (0.45, 0.45, 0.5), "Slate", map_folder)
+    create_block("Hill3", (30, 4, 30), (0, 10, 0), (0.5, 0.5, 0.55), "Slate", map_folder)
 
-    # Throne
-    create_block("ThroneSeat", (8, 3, 8), (0, 12+1.5, 0), (1, 0.8, 0), "Metal", map_folder)
-    create_block("ThroneBack", (8, 10, 2), (0, 12+5, 3), (0.5, 0, 0), "Fabric", map_folder)
+    # Throne - Gold & Red
+    create_block("ThroneSeat", (8, 3, 8), (0, 12+1.5, 0), (1, 0.84, 0), "Metal", map_folder)
+    create_block("ThroneBack", (8, 10, 2), (0, 12+5, 3), (0.8, 0, 0.1), "Fabric", map_folder)
 
-    # Carpet
-    create_block("Carpet", (6, 0.2, 40), (0, 12.1, 15), (0.6, 0, 0), "Fabric", map_folder)
+    # Carpet - Royal Red
+    create_block("Carpet", (6, 0.2, 40), (0, 12.1, 15), (0.8, 0, 0.1), "Fabric", map_folder)
 
     # --- VILLAGE (Outside Walls) ---
     # Generate houses randomly outside
-    for _ in range(8):
-        # Random pos outside 70 radius, inside 200
+    for _ in range(12):
         angle = random.uniform(0, 6.28)
-        dist = random.uniform(80, 180)
+        dist = random.uniform(110, 220) # Further out past moat
         x = math.cos(angle) * dist
         z = math.sin(angle) * dist
         create_house(map_folder, (x, 0, z))
 
     # --- FOREST ---
-    for _ in range(40):
+    for _ in range(60):
         angle = random.uniform(0, 6.28)
-        dist = random.uniform(70, 220)
+        dist = random.uniform(100, 280)
         x = math.cos(angle) * dist
         z = math.sin(angle) * dist
         create_tree(map_folder, (x, 0, z))
 
     # --- LIGHTING ---
     lighting = RobloxItem("Lighting", properties={
-        "Ambient": ("Color3", (0.1, 0.1, 0.1)),
-        "Brightness": ("Float", 1.2),
-        "TimeOfDay": ("String", "18:00:00"), # Sunset
-        "OutdoorAmbient": ("Color3", (0.4, 0.3, 0.2)),
+        "Ambient": ("Color3", (0.3, 0.3, 0.35)), # Slight Blue tint
+        "Brightness": ("Float", 1.5),
+        "TimeOfDay": ("String", "14:00:00"), # Afternoon (Brighter)
+        "OutdoorAmbient": ("Color3", (0.6, 0.6, 0.65)),
         "GlobalShadows": ("Bool", True)
     })
 
-    blur = RobloxItem("BlurEffect", "Blur", {"Size": ("Float", 2)})
-    bloom = RobloxItem("BloomEffect", "Bloom", {"Intensity": ("Float", 0.3), "Size": ("Float", 20)})
+    # SunRays for nice look
+    sunrays = RobloxItem("SunRaysEffect", "SunRays", {"Intensity": ("Float", 0.15), "Spread": ("Float", 0.6)})
+    bloom = RobloxItem("BloomEffect", "Bloom", {"Intensity": ("Float", 0.2), "Size": ("Float", 20)})
     atm = RobloxItem("Atmosphere", "Atmosphere", {
-        "Density": ("Float", 0.35),
+        "Density": ("Float", 0.3),
         "Offset": ("Float", 0),
-        "Color": ("Color3", (0.7, 0.5, 0.4)),
-        "Decay": ("Color3", (0.4, 0.3, 0.2)),
-        "Glare": ("Float", 0.5),
-        "Haze": ("Float", 1.0)
+        "Color": ("Color3", (0.6, 0.7, 0.9)), # Blueish Haze
+        "Decay": ("Color3", (0.5, 0.5, 0.6)),
+        "Glare": ("Float", 0.3),
+        "Haze": ("Float", 1.5)
     })
 
-    lighting.add_child(blur)
+    lighting.add_child(sunrays)
     lighting.add_child(bloom)
     lighting.add_child(atm)
 
@@ -579,7 +599,7 @@ def generate_roblox_file():
     starter_gui = RobloxItem("StarterGui")
     screen_gui = RobloxItem("ScreenGui", "GameGui")
 
-    # --- GUI DEFINITIONS (Same as before but cleaner structure if needed) ---
+    # --- GUI DEFINITIONS ---
     main_frame = RobloxItem("Frame", "MainFrame", {
         "Size": ("UDim2", (0.3, 0, 0.25, 0)),
         "Position": ("UDim2", (0.02, 0, 0.73, 0)),
