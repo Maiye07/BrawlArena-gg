@@ -1,0 +1,367 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="RBX8F1ADE7B88F642C189BFCE2B557F9BE0">
+		<Properties>
+			<string name="Name">Workspace</string>
+			<bool name="FilteringEnabled">true</bool>
+		</Properties>
+		<Item class="Part" referent="RBX8876A8A078A947A2A3245A56381C74F7">
+			<Properties>
+				<string name="Name">Baseplate</string>
+				<Vector3 name="Size">
+					<X>200</X><Y>1</Y><Z>200</Z>
+				</Vector3>
+				<Vector3 name="Position">
+					<X>0</X><Y>-0.5</Y><Z>0</Z>
+				</Vector3>
+				<bool name="Anchored">true</bool>
+				<bool name="Locked">true</bool>
+				<Color3 name="Color3">
+					<R>0.3</R><G>0.3</G><B>0.3</B>
+				</Color3>
+				<string name="Material">Slate</string>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX8BF3CD73C54C4486A2259076E97CBACB">
+			<Properties>
+				<string name="Name">ThroneBase</string>
+				<string name="Shape">Cylinder</string>
+				<Vector3 name="Size">
+					<X>20</X><Y>2</Y><Z>20</Z>
+				</Vector3>
+				<Vector3 name="Position">
+					<X>0</X><Y>1</Y><Z>0</Z>
+				</Vector3>
+				<bool name="Anchored">true</bool>
+				<Color3 name="Color3">
+					<R>0.5</R><G>0.2</G><B>0</B>
+				</Color3>
+				<string name="Material">WoodPlanks</string>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX8EEB096673DB4C138887DB88CC515D48">
+			<Properties>
+				<string name="Name">ThroneChair</string>
+				<Vector3 name="Size">
+					<X>4</X><Y>6</Y><Z>4</Z>
+				</Vector3>
+				<Vector3 name="Position">
+					<X>0</X><Y>5</Y><Z>0</Z>
+				</Vector3>
+				<bool name="Anchored">true</bool>
+				<Color3 name="Color3">
+					<R>1</R><G>0.84</G><B>0</B>
+				</Color3>
+				<string name="Material">Metal</string>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="Lighting" referent="RBXA431C0625F5E48D0AD05AEB2A4636DE6">
+		<Properties>
+			<string name="Name">Lighting</string>
+			<Color3 name="Ambient">
+				<R>0.5</R><G>0.5</G><B>0.5</B>
+			</Color3>
+			<float name="Brightness">2.0</float>
+			<string name="TimeOfDay">14:00:00</string>
+		</Properties>
+	</Item>
+	<Item class="ServerScriptService" referent="RBX33E69C508B46468A80962120A53AEA9B">
+		<Properties>
+			<string name="Name">ServerScriptService</string>
+		</Properties>
+		<Item class="Script" referent="RBX8575D2EA89F14BC58726E5E2086293F4">
+			<Properties>
+				<string name="Name">MainGameScript</string>
+				<ProtectedString name="Source"><![CDATA[
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerStorage = game:GetService("ServerStorage")
+local Workspace = game:GetService("Workspace")
+
+-- Configuration
+local PASSIVE_GAIN = 1
+local ZONE_BONUS = 5
+local REBIRTH_BASE_COST = 100
+local THRONE_POSITION = Vector3.new(0, 5, 0)
+local ZONE_RADIUS = 15
+
+-- Create RemoteEvent
+local rebirthEvent = Instance.new("RemoteEvent")
+rebirthEvent.Name = "RebirthEvent"
+rebirthEvent.Parent = ReplicatedStorage
+
+-- Function to calculate cost
+local function getRebirthCost(rebirths)
+    return REBIRTH_BASE_COST * (rebirths + 1)
+end
+
+-- Player Setup
+Players.PlayerAdded:Connect(function(player)
+    -- Create Leaderstats
+    local leaderstats = Instance.new("Folder")
+    leaderstats.Name = "leaderstats"
+    leaderstats.Parent = player
+
+    local brainrot = Instance.new("IntValue")
+    brainrot.Name = "Brainrot"
+    brainrot.Value = 0
+    brainrot.Parent = leaderstats
+
+    local rebirths = Instance.new("IntValue")
+    rebirths.Name = "Rebirths"
+    rebirths.Value = 0
+    rebirths.Parent = leaderstats
+
+    -- Give Sword on Respawn
+    player.CharacterAdded:Connect(function(char)
+        local swordTemplate = ServerStorage:FindFirstChild("KingSword")
+        if swordTemplate then
+            local sword = swordTemplate:Clone()
+            sword.Parent = player.Backpack
+        end
+
+        -- Optional: Teleport to spawn area
+        char:MoveTo(Vector3.new(0, 10, 30))
+    end)
+end)
+
+-- Rebirth Handler
+rebirthEvent.OnServerEvent:Connect(function(player)
+    local ls = player:FindFirstChild("leaderstats")
+    if not ls then return end
+
+    local cost = getRebirthCost(ls.Rebirths.Value)
+    if ls.Brainrot.Value >= cost then
+        ls.Brainrot.Value = 0
+        ls.Rebirths.Value = ls.Rebirths.Value + 1
+        -- Visual effect could go here
+    end
+end)
+
+-- Main Game Loop (Passive Gain + Zone Check)
+spawn(function()
+    while true do
+        wait(1)
+        for _, player in pairs(Players:GetPlayers()) do
+            if player:FindFirstChild("leaderstats") then
+                local mult = player.leaderstats.Rebirths.Value + 1
+                local gain = PASSIVE_GAIN * mult
+
+                -- Check Zone (King of the Hill logic)
+                if player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+                    local hrp = player.Character.HumanoidRootPart
+                    local dist = (hrp.Position - THRONE_POSITION).Magnitude
+                    if dist < ZONE_RADIUS then
+                        gain = gain + (ZONE_BONUS * mult)
+                        -- Give visual feedback
+                        local highlight = Instance.new("Highlight")
+                        highlight.Adornee = player.Character
+                        highlight.FillColor = Color3.fromRGB(255, 215, 0) -- Gold
+                        highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+                        highlight.Parent = player.Character
+                        game:GetService("Debris"):AddItem(highlight, 0.9)
+                    end
+                end
+
+                player.leaderstats.Brainrot.Value = player.leaderstats.Brainrot.Value + gain
+            end
+        end
+    end
+end)
+]]></ProtectedString>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerStorage" referent="RBX5A6075DA45D8448F8D807F9218C86C5C">
+		<Properties>
+			<string name="Name">ServerStorage</string>
+		</Properties>
+		<Item class="Tool" referent="RBXE4F580A8E01A4597BB0D808628946F0D">
+			<Properties>
+				<string name="Name">KingSword</string>
+				<bool name="CanBeDropped">false</bool>
+				<bool name="RequiresHandle">true</bool>
+			</Properties>
+			<Item class="Part" referent="RBX37D6AD4B7A1F4DDCB833F978A2466298">
+				<Properties>
+					<string name="Name">Handle</string>
+					<Vector3 name="Size">
+						<X>0.5</X><Y>3</Y><Z>0.5</Z>
+					</Vector3>
+					<Color3 name="Color3">
+						<R>0.8</R><G>0.8</G><B>0.8</B>
+					</Color3>
+					<string name="Material">Metal</string>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXB724F0E5FADC4681AE2DE46B99FFBACD">
+				<Properties>
+					<string name="Name">SwordLogic</string>
+					<ProtectedString name="Source"><![CDATA[
+local tool = script.Parent
+local handle = tool:WaitForChild("Handle")
+
+local DAMAGE = 10
+local STEAL_AMOUNT = 5
+local COOLDOWN = 0.8
+local isSwinging = false
+local canAttack = true
+
+tool.Activated:Connect(function()
+    if not canAttack then return end
+    canAttack = false
+    isSwinging = true
+
+    -- Visual swing (simple rotation animation could be added here if we had AnimationId)
+    -- For now, just the logic window
+
+    wait(0.3) -- Active hit window
+    isSwinging = false
+    wait(COOLDOWN - 0.3)
+    canAttack = true
+end)
+
+handle.Touched:Connect(function(hit)
+    if not isSwinging then return end
+
+    local char = hit.Parent
+    local hum = char:FindFirstChild("Humanoid")
+
+    if hum and char ~= tool.Parent then
+        local attacker = game.Players:GetPlayerFromCharacter(tool.Parent)
+        local victim = game.Players:GetPlayerFromCharacter(char)
+
+        -- Tag check (simple debounce per swing logic missing, but functional for basic needs)
+        -- To avoid multi-hit, usually we add a hit list per swing.
+        -- For simplicity here, we rely on cooldown, though this allows hitting same person twice if they move into it?
+        -- Let's add a quick debounce per touch.
+        if hum:FindFirstChild("HitDebounce") then return end
+
+        local debounce = Instance.new("BoolValue")
+        debounce.Name = "HitDebounce"
+        debounce.Parent = hum
+        game:GetService("Debris"):AddItem(debounce, 0.5)
+
+        hum:TakeDamage(DAMAGE)
+
+        if attacker and victim and victim:FindFirstChild("leaderstats") and attacker:FindFirstChild("leaderstats") then
+             local steal = STEAL_AMOUNT
+             if victim.leaderstats.Brainrot.Value < steal then
+                 steal = victim.leaderstats.Brainrot.Value
+             end
+
+             victim.leaderstats.Brainrot.Value = victim.leaderstats.Brainrot.Value - steal
+             attacker.leaderstats.Brainrot.Value = attacker.leaderstats.Brainrot.Value + steal
+        end
+    end
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="StarterGui" referent="RBX4D6F34F25EA740969B4DD77585DE92EB">
+		<Properties>
+			<string name="Name">StarterGui</string>
+		</Properties>
+		<Item class="ScreenGui" referent="RBX42C23A86B508423BA2AAB47F51B33306">
+			<Properties>
+				<string name="Name">RebirthGui</string>
+			</Properties>
+			<Item class="Frame" referent="RBX49F0B0043788428288396FE2F855604D">
+				<Properties>
+					<string name="Name">Frame</string>
+					<UDim2 name="Size">
+						<XS>0.3</XS><XO>0</XO><YS>0.2</YS><YO>0</YO>
+					</UDim2>
+					<UDim2 name="Position">
+						<XS>0.05</XS><XO>0</XO><YS>0.75</YS><YO>0</YO>
+					</UDim2>
+					<Color3 name="BackgroundColor3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<float name="BackgroundTransparency">0.2</float>
+				</Properties>
+				<Item class="TextLabel" referent="RBX8B7ACDA4052F42B39C3704C19E91A66D">
+					<Properties>
+						<string name="Name">InfoLabel</string>
+						<UDim2 name="Size">
+							<XS>1</XS><XO>0</XO><YS>0.6</YS><YO>0</YO>
+						</UDim2>
+						<UDim2 name="Position">
+							<XS>0</XS><XO>0</XO><YS>0</YS><YO>0</YO>
+						</UDim2>
+						<float name="BackgroundTransparency">1.0</float>
+						<Color3 name="TextColor3">
+							<R>1</R><G>1</G><B>1</B>
+						</Color3>
+						<bool name="TextScaled">true</bool>
+						<string name="Text">Loading...</string>
+					</Properties>
+				</Item>
+				<Item class="TextButton" referent="RBX58783EBBAEB64EC882AB8C373CBF826B">
+					<Properties>
+						<string name="Name">RebirthButton</string>
+						<UDim2 name="Size">
+							<XS>0.8</XS><XO>0</XO><YS>0.3</YS><YO>0</YO>
+						</UDim2>
+						<UDim2 name="Position">
+							<XS>0.1</XS><XO>0</XO><YS>0.65</YS><YO>0</YO>
+						</UDim2>
+						<Color3 name="BackgroundColor3">
+							<R>0.8</R><G>0</G><B>0</B>
+						</Color3>
+						<Color3 name="TextColor3">
+							<R>1</R><G>1</G><B>1</B>
+						</Color3>
+						<bool name="TextScaled">true</bool>
+						<string name="Text">REBIRTH</string>
+					</Properties>
+				</Item>
+			</Item>
+			<Item class="LocalScript" referent="RBX9F56C2395C334F6ABACE01A44AAA78A9">
+				<Properties>
+					<string name="Name">GuiManager</string>
+					<ProtectedString name="Source"><![CDATA[
+local player = game.Players.LocalPlayer
+local pGui = player:WaitForChild("PlayerGui")
+local screenGui = script.Parent
+local frame = screenGui:WaitForChild("Frame")
+local rebirthBtn = frame:WaitForChild("RebirthButton")
+local infoLabel = frame:WaitForChild("InfoLabel")
+local REBIRTH_BASE_COST = 100
+
+local remote = game.ReplicatedStorage:WaitForChild("RebirthEvent")
+
+game:GetService("RunService").RenderStepped:Connect(function()
+    if player:FindFirstChild("leaderstats") then
+        local brainrot = player.leaderstats.Brainrot.Value
+        local rebirths = player.leaderstats.Rebirths.Value
+        local cost = REBIRTH_BASE_COST * (rebirths + 1)
+
+        infoLabel.Text = "Brainrot: " .. brainrot .. "\nRebirths: " .. rebirths .. "\nCost: " .. cost
+
+        if brainrot >= cost then
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(0, 255, 0) -- Green
+        else
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(200, 50, 50) -- Red
+        end
+    end
+end)
+
+rebirthBtn.MouseButton1Click:Connect(function()
+    remote:FireServer()
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="ReplicatedStorage" referent="RBX17B8D38CDC1044FDB5792DAE955055B2">
+		<Properties>
+			<string name="Name">ReplicatedStorage</string>
+		</Properties>
+	</Item>
+</roblox>
