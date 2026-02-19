@@ -1,187 +1,4309 @@
 <roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
 	<External>null</External>
 	<External>nil</External>
-	<Item class="Workspace" referent="RBXADD935D6CF9F42A3A5263B8A5C20DF4C">
+	<Item class="Workspace" referent="RBX2ADAEDAAF12D4D4AA0D0D22DC04DC3CE">
 		<Properties>
 			<string name="Name">Workspace</string>
 			<bool name="FilteringEnabled">true</bool>
 		</Properties>
-		<Item class="Part" referent="RBX659C662FE82B4A4C86A632E08F5EF85B">
+		<Item class="Part" referent="RBXDE5303AE82F34EB08330A64E2A76F4DA">
 			<Properties>
-				<string name="Name">Baseplate</string>
+				<string name="Name">Ground</string>
 				<Vector3 name="Size">
-					<X>200</X><Y>1</Y><Z>200</Z>
+					<X>500</X><Y>2</Y><Z>500</Z>
 				</Vector3>
 				<Vector3 name="Position">
-					<X>0</X><Y>-0.5</Y><Z>0</Z>
+					<X>0</X><Y>-1</Y><Z>0</Z>
 				</Vector3>
 				<bool name="Anchored">true</bool>
 				<bool name="Locked">true</bool>
 				<Color3 name="Color3">
-					<R>0.2</R><G>0.4</G><B>0.2</B>
+					<R>0.2</R><G>0.35</G><B>0.2</B>
 				</Color3>
 				<string name="Material">Grass</string>
 			</Properties>
 		</Item>
-		<Item class="Part" referent="RBX3F8EA5D84EB3495083938D2FAE6E8645">
+		<Item class="Folder" referent="RBX39A701F261DF49748485F152F7DF24D0">
 			<Properties>
-				<string name="Name">Wall_0</string>
-				<Vector3 name="Size">
-					<X>160</X><Y>10</Y><Z>2</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>5.0</Y><Z>80</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.4</R><G>0.4</G><B>0.4</B>
-				</Color3>
-				<string name="Material">Cobblestone</string>
+				<string name="Name">Map</string>
 			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX4222008A251C4AE09B9190F66AD9606E">
-			<Properties>
-				<string name="Name">Wall_1</string>
-				<Vector3 name="Size">
-					<X>160</X><Y>10</Y><Z>2</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>5.0</Y><Z>-80</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.4</R><G>0.4</G><B>0.4</B>
-				</Color3>
-				<string name="Material">Cobblestone</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBXF5BF4EC0B18E4A4F81F9233F476C3C40">
-			<Properties>
-				<string name="Name">Wall_2</string>
-				<Vector3 name="Size">
-					<X>2</X><Y>10</Y><Z>160</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>80</X><Y>5.0</Y><Z>0</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.4</R><G>0.4</G><B>0.4</B>
-				</Color3>
-				<string name="Material">Cobblestone</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX6F0C4F86AB264C90A3E9801C61DB2F7D">
-			<Properties>
-				<string name="Name">Wall_3</string>
-				<Vector3 name="Size">
-					<X>2</X><Y>10</Y><Z>160</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>-80</X><Y>5.0</Y><Z>0</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.4</R><G>0.4</G><B>0.4</B>
-				</Color3>
-				<string name="Material">Cobblestone</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX159EBF4987A042F4A84DBF03D6A19682">
-			<Properties>
-				<string name="Name">ThroneBase</string>
-				<Vector3 name="Size">
-					<X>20</X><Y>2</Y><Z>20</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>1</Y><Z>0</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.3</R><G>0.1</G><B>0.1</B>
-				</Color3>
-				<string name="Material">WoodPlanks</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX03C9212283054E2090939C32E828FEA9">
-			<Properties>
-				<string name="Name">ThroneSeat</string>
-				<Vector3 name="Size">
-					<X>6</X><Y>2</Y><Z>6</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>3</Y><Z>0</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>1</R><G>0.8</G><B>0</B>
-				</Color3>
-				<string name="Material">Metal</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX807800B756B144F4A27587833EC289AA">
-			<Properties>
-				<string name="Name">ThroneBack</string>
-				<Vector3 name="Size">
-					<X>6</X><Y>8</Y><Z>2</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>7</Y><Z>2</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<Color3 name="Color3">
-					<R>0.6</R><G>0</G><B>0</B>
-				</Color3>
-				<string name="Material">Fabric</string>
-			</Properties>
-		</Item>
-		<Item class="Part" referent="RBX25DA52EB85B64087A5B22F33678A36B3">
-			<Properties>
-				<string name="Name">ZoneMarker</string>
-				<Vector3 name="Size">
-					<X>30</X><Y>0.2</Y><Z>30</Z>
-				</Vector3>
-				<Vector3 name="Position">
-					<X>0</X><Y>2.1</Y><Z>0</Z>
-				</Vector3>
-				<bool name="Anchored">true</bool>
-				<bool name="CanCollide">false</bool>
-				<float name="Transparency">0.5</float>
-				<Color3 name="Color3">
-					<R>1</R><G>0.84</G><B>0</B>
-				</Color3>
-				<string name="Material">Neon</string>
-				<string name="Shape">Block</string>
-			</Properties>
+			<Item class="Part" referent="RBX805630C9FE7D46ADA18B604A8ACE2DCD">
+				<Properties>
+					<string name="Name">TowerBase</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>40</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>20</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.3</G><B>0.3</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4E9829E0B35241ABB24810103C92CBB6">
+				<Properties>
+					<string name="Name">TowerTop</string>
+					<Vector3 name="Size">
+						<X>17</X><Y>2</Y><Z>17</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>42</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXEA558B2EA4E843F381DE1AAF5F8A1CAC">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB64A231F8ED74CAAAF6D2BAA50B3AEC4">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB118E79B16334C4FABE14E4C48A14088">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6AFE8B30908C46FD950774602BA885DB">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXAE276BCFDFAC443A8D74B7AA1834D95E">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX35719391E4274F4E965A557A8F3E60BC">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX26F74E328C2F41678F55F14AD217FFDF">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX7E1D7C5E22984FA9A34A88035275C821">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX39883A8B50C344A394F68FBE32E30FE4">
+				<Properties>
+					<string name="Name">TowerBase</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>40</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>20</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.3</G><B>0.3</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3F047780DA25403D927F23B830C8D872">
+				<Properties>
+					<string name="Name">TowerTop</string>
+					<Vector3 name="Size">
+						<X>17</X><Y>2</Y><Z>17</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>42</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3FDA8ECC583441308FEC38822CF40807">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXEBC9F9318E9D4BCEA16CBA5AD3586F28">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB7C0BD38FFA84E20B53A534EACC5BC01">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>53</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX332FAB5767C74D73A2D398FFF6C20CA0">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX54DB13DB8D404D24BA2462A27C04C554">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1C51D76B41B34ED79C6F8E4661968322">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX7D1CFF136FD54BA6B510BD74554D1869">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX68FCD2DF0BE94E389780ED964B0C1244">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>67</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXAC97FA62A9174486969B96AEA0785701">
+				<Properties>
+					<string name="Name">TowerBase</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>40</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>20</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.3</G><B>0.3</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX302ED76C2903425AB7051D6C6D951E38">
+				<Properties>
+					<string name="Name">TowerTop</string>
+					<Vector3 name="Size">
+						<X>17</X><Y>2</Y><Z>17</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>42</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1843E5C5BF2F4AE69FE979ADAFB025E8">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4AB32FEED55F4D16996D4264380DD729">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0871AF6EE5B24021BA3030FABFC99AD6">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX88AF3CE939174B0F866B827440739C9D">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX9C284F58BD7E48F0B70854EBE067D6EA">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX45D94060CBC844DE9F53CB7A9A127A9C">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX7136ECE0B135426283EEF6319C445747">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF3887820BF3946FE9E941BCA83D1E87D">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX9F90AD616F8544759A3BFBD0AD6F41DA">
+				<Properties>
+					<string name="Name">TowerBase</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>40</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>20</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.3</G><B>0.3</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX26B84ADDA365443191EC658CDE5C9F6E">
+				<Properties>
+					<string name="Name">TowerTop</string>
+					<Vector3 name="Size">
+						<X>17</X><Y>2</Y><Z>17</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>42</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB734FCFAC0A14CE3BAEB1B39F1063E3E">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXD6B47EFDD5D243EC80D92F2BF37ACBBA">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6F59B6CB29F54FEA9AFD6CBE4B490A9B">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-67</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX9DA9BF63AECB4E86916E1281A21BA8F0">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX212C5F2A4764433D88D0D74FE5D4F3FE">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX278BE4641C604BD9B2DE8CF883B9B4C6">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>-67</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX90E78F66DD1F46E29C177C7B938ADC78">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF0EF57C737DA4AA29D3E1B0AE2B25CB8">
+				<Properties>
+					<string name="Name">Merlon</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>3</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-53</X><Y>44.5</Y><Z>-53</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.2</R><G>0.2</G><B>0.2</B>
+					</Color3>
+					<string name="Material">Concrete</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX06FCD1E65B4B4088B696DACA48C85CA5">
+				<Properties>
+					<string name="Name">WallN</string>
+					<Vector3 name="Size">
+						<X>120</X><Y>20</Y><Z>4</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>10.0</Y><Z>60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.4</G><B>0.4</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX2BFEA159A7AC40AD8EF1106452CDF613">
+				<Properties>
+					<string name="Name">WallS</string>
+					<Vector3 name="Size">
+						<X>120</X><Y>20</Y><Z>4</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>10.0</Y><Z>-60</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.4</G><B>0.4</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA1519510D0964A4B8934A7BD7140B0F7">
+				<Properties>
+					<string name="Name">WallE</string>
+					<Vector3 name="Size">
+						<X>4</X><Y>20</Y><Z>120</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>60</X><Y>10.0</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.4</G><B>0.4</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX837346F3FB964A6ABA108435E99E9681">
+				<Properties>
+					<string name="Name">WallW</string>
+					<Vector3 name="Size">
+						<X>4</X><Y>20</Y><Z>120</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-60</X><Y>10.0</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.4</G><B>0.4</B>
+					</Color3>
+					<string name="Material">Cobblestone</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX40743F699F2E47A0B9DE15A724AEA6B1">
+				<Properties>
+					<string name="Name">Hill1</string>
+					<Vector3 name="Size">
+						<X>50</X><Y>4</Y><Z>50</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>2</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3A4993A5456A4107A7A3324561A1463F">
+				<Properties>
+					<string name="Name">Hill2</string>
+					<Vector3 name="Size">
+						<X>40</X><Y>4</Y><Z>40</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>6</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX5B41D38F7353477693582082A97E5ADE">
+				<Properties>
+					<string name="Name">Hill3</string>
+					<Vector3 name="Size">
+						<X>30</X><Y>4</Y><Z>30</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>10</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.25</R><G>0.25</G><B>0.25</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX250D74D4B1AF4159B71B2EA06C0FE448">
+				<Properties>
+					<string name="Name">ThroneSeat</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>3</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>13.5</Y><Z>0</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>1</R><G>0.8</G><B>0</B>
+					</Color3>
+					<string name="Material">Metal</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE1AA196872754974A34CBB98A936E4BC">
+				<Properties>
+					<string name="Name">ThroneBack</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>10</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>17</Y><Z>3</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.5</R><G>0</G><B>0</B>
+					</Color3>
+					<string name="Material">Fabric</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX38930AB6E3FD48409DF85B1A933E69E0">
+				<Properties>
+					<string name="Name">Carpet</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>0.2</Y><Z>40</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0</X><Y>12.1</Y><Z>15</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0</G><B>0</B>
+					</Color3>
+					<string name="Material">Fabric</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4367C58570904006A98C8CE118938759">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.89791350622156</X><Y>6</Y><Z>-158.54270656212782</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX381E51B760FC4BE5800037CE725AD2F1">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.89791350622156</X><Y>15</Y><Z>-154.79270656212782</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX72B6E93571A94B2A959BC4B72BA2F8AC">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.89791350622156</X><Y>15</Y><Z>-162.29270656212782</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX87A16EE3DD264EC5AFAAD2CA2D375EF2">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-17.872604358734606</X><Y>6</Y><Z>165.39249518400956</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXC1FBD592B4BE4A9A883F7C133A05D4EF">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-17.872604358734606</X><Y>15</Y><Z>169.14249518400956</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX3042E5158DD44A909CAC4225ADA631E8">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-17.872604358734606</X><Y>15</Y><Z>161.64249518400956</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC9D9A2B3F9964FC1BDE52BA603E6B56C">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>59.23436232755688</X><Y>6</Y><Z>109.70041389968772</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXFFB3A3BC755B4AD7A1570D0A5F1F78D4">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>59.23436232755688</X><Y>15</Y><Z>113.45041389968772</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX16C88246344C4BD1B576E9F98625CC6A">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>59.23436232755688</X><Y>15</Y><Z>105.95041389968772</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX13B9CEE486374EE3A0BBD6A021B352C1">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.90598994793099</X><Y>6</Y><Z>18.54187615932864</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXEE781AC259904485AD6AEB0FE7CBA6DC">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.90598994793099</X><Y>15</Y><Z>22.29187615932864</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX7347FDB5E9484E848EC6623D3430A0AE">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.90598994793099</X><Y>15</Y><Z>14.791876159328641</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX761842A97BE24DAA9D7C122D066E5EF6">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>107.03128113959814</X><Y>6</Y><Z>-134.6739263444179</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX3634427400DC40BC85BB50DB98B5AF72">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>107.03128113959814</X><Y>15</Y><Z>-130.9239263444179</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX12051670DD4647C6A8B20EEE4A4CC1D5">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>107.03128113959814</X><Y>15</Y><Z>-138.4239263444179</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXEA137FCB0E014428B94AB10040736A08">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-117.9891558129018</X><Y>6</Y><Z>-54.2842423165619</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXD12AF8E95ADF459291CA04E727EF4B86">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-117.9891558129018</X><Y>15</Y><Z>-50.5342423165619</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXC8F14E0851D94D17A26FD911CA585F55">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-117.9891558129018</X><Y>15</Y><Z>-58.0342423165619</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXABD2032DE3634628AAED0265389A0403">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>42.544984316858184</X><Y>6</Y><Z>153.19311229730044</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX3C2E30F8CAD04218BE3B487FA32A6BEA">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>42.544984316858184</X><Y>15</Y><Z>156.94311229730044</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX87F3693F2D4447C2A2681D8ABEF6655B">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>42.544984316858184</X><Y>15</Y><Z>149.44311229730044</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX317EE0FE957E4A72A0EA350E18A99AE1">
+				<Properties>
+					<string name="Name">HouseBody</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>12</Y><Z>15</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-68.41035905222026</X><Y>6</Y><Z>115.06425906583657</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.6</R><G>0.5</G><B>0.4</B>
+					</Color3>
+					<string name="Material">WoodPlanks</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBXA2869216D30942F4A8F01526263D7EA9">
+				<Properties>
+					<string name="Name">Roof1</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-68.41035905222026</X><Y>15</Y><Z>118.81425906583657</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>0</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="WedgePart" referent="RBX265A4E4823EF4F22B4F36ADD37BD77B1">
+				<Properties>
+					<string name="Name">Roof2</string>
+					<Vector3 name="Size">
+						<X>15</X><Y>6</Y><Z>7.5</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-68.41035905222026</X><Y>15</Y><Z>111.31425906583657</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.3</R><G>0.1</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Slate</string>
+					<Vector3 name="Rotation">
+						<X>0</X><Y>180</Y><Z>0</Z>
+					</Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFD2F5A4575AA4EA8907D7B3B258C6984">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>56.94670490634919</X><Y>7.0</Y><Z>-178.8115555909365</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX45857E00736847D59C5F39AC6CFC3196">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>56.94670490634919</X><Y>12</Y><Z>-178.8115555909365</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX325CD908F13D47ADB4BFB47BD4A3DF56">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>56.94670490634919</X><Y>14.4</Y><Z>-178.8115555909365</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX440E8EFA03384983AC76292A8893E46B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>56.94670490634919</X><Y>17.6</Y><Z>-178.8115555909365</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXCE00F9CFF28646E9B18F1C5641EF3BCB">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.28089954324511</X><Y>7.0</Y><Z>-6.0904308650269074</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX5C0D053365D9416987061781E9FD5E3C">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.28089954324511</X><Y>12</Y><Z>-6.0904308650269074</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX2DDA1379D53944AEB1EC4D0F619CB419">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.28089954324511</X><Y>14.4</Y><Z>-6.0904308650269074</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXD270B0F5BBC74ED7B8D1A70A9480C6DF">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.28089954324511</X><Y>17.2</Y><Z>-6.0904308650269074</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX21AC13F487C54FC4A7AF5803D17F4380">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.22418962742277</X><Y>5.5</Y><Z>-115.84295774998557</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX17C49F37F2694EFF99AD04179611748E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.22418962742277</X><Y>9</Y><Z>-115.84295774998557</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF799A3A3F2CF4574B4B8566C49EA980D">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.22418962742277</X><Y>12.2</Y><Z>-115.84295774998557</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6484D9BAB12B48EA949ACDB9236B0F6B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.22418962742277</X><Y>14.6</Y><Z>-115.84295774998557</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX08BE96AAEB1443A6A8E9E3E41AAA8CC1">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-39.43812567904239</X><Y>7.0</Y><Z>116.84654950200883</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA0CE62E3F2F44C1A9A8B95AF2BE4A006">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-39.43812567904239</X><Y>12</Y><Z>116.84654950200883</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX24CE11790F7C4E1CA3EB35BEA66246DB">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-39.43812567904239</X><Y>15.6</Y><Z>116.84654950200883</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4825E8E1EF314904829F837CF2AD0886">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-39.43812567904239</X><Y>18.4</Y><Z>116.84654950200883</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB31D714C74DC4FD0ACB984B86A82B3C8">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>84.72520369721622</X><Y>4.5</Y><Z>-125.72937234704224</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX233210DA0DFC4DA8BAEA13E42FDBAF1A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>84.72520369721622</X><Y>7</Y><Z>-125.72937234704224</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6393E0B78FF74F7B9F7D4155F5F7FC56">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>84.72520369721622</X><Y>10.6</Y><Z>-125.72937234704224</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX81C5573801F047B2A7D24CBA67A84B2E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>84.72520369721622</X><Y>13.399999999999999</Y><Z>-125.72937234704224</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFC68FD2DF8064CEF92DADE5DCCFA2520">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>47.59863879377427</X><Y>6.5</Y><Z>190.4294713465731</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE1D1F2A71A964B73806926E141A09F25">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>47.59863879377427</X><Y>11</Y><Z>190.4294713465731</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX8D0D1648CAA743DD85D28E93EB54CA29">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>47.59863879377427</X><Y>13.8</Y><Z>190.4294713465731</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX89EA436959A64D7E94A45106273B5C0B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>47.59863879377427</X><Y>16.2</Y><Z>190.4294713465731</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA98455902B8E4AD1A5A422D54635292F">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>142.65250414309426</X><Y>4.5</Y><Z>-149.62614022503521</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX5F5C2CDA11034E1F895C9A9A7DF9EF62">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>142.65250414309426</X><Y>7</Y><Z>-149.62614022503521</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX78CFA7E700C640EDA075D5C22FE89DF3">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>142.65250414309426</X><Y>9.4</Y><Z>-149.62614022503521</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE1C3523614704BD8B96A9EC245F4481A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>142.65250414309426</X><Y>13.4</Y><Z>-149.62614022503521</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXAE1EA4C72FB54DC3BDB5F20889CFD64E">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-83.74826778803619</X><Y>7.0</Y><Z>-199.2854460210789</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX5DE869CAD52547128184E07820E15266">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-83.74826778803619</X><Y>12</Y><Z>-199.2854460210789</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC33567CAD1D14A7C84ECB49A6283F44D">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-83.74826778803619</X><Y>15.2</Y><Z>-199.2854460210789</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF13878F6825242D893294AA4A748671A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-83.74826778803619</X><Y>18.4</Y><Z>-199.2854460210789</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0A21571B398A46A5BDE150BB7174278B">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>121.00066053714511</X><Y>5.5</Y><Z>-88.02936886520394</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX17669843188E402BB8EF3B0213732D95">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>121.00066053714511</X><Y>9</Y><Z>-88.02936886520394</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFC42316DCC594132AB69C13E6C73DF16">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>121.00066053714511</X><Y>12.6</Y><Z>-88.02936886520394</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX71BF4A333A824AABBE3768321CA83927">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>121.00066053714511</X><Y>15.0</Y><Z>-88.02936886520394</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC7D6ABB5F8264216901DFFCAF28114CE">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-173.22132219008589</X><Y>6.5</Y><Z>83.32762080469966</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX421D1336BD5E497DB43D6EDD2313BCD6">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-173.22132219008589</X><Y>11</Y><Z>83.32762080469966</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX245F2128F1F849318F4826CF5F0FC558">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-173.22132219008589</X><Y>13.4</Y><Z>83.32762080469966</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA5DC02512D1B4C9397AE00D3C469C5B0">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-173.22132219008589</X><Y>15.8</Y><Z>83.32762080469966</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXDCA937637E234EC7ACD09CD1F8A85BD0">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>80.62090817065011</X><Y>5.5</Y><Z>-85.52931202543067</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXD15DAD0915B545FB8EE63876387FC420">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>80.62090817065011</X><Y>9</Y><Z>-85.52931202543067</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA7F216790A9749FEAB0508658CA4936C">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>80.62090817065011</X><Y>11.8</Y><Z>-85.52931202543067</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXCED8CDA0F83A4380B7FF8192FCACA0E7">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>80.62090817065011</X><Y>15.0</Y><Z>-85.52931202543067</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXDD7B6BE158824E7DA49CE6C8B6BB6717">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>62.645697771646525</X><Y>7.0</Y><Z>75.14116143644388</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX88C17898B3D246708EB4FC1D5204E9D2">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>62.645697771646525</X><Y>12</Y><Z>75.14116143644388</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX83B5A3857B3043A8B5C3935CF17F9159">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>62.645697771646525</X><Y>14.8</Y><Z>75.14116143644388</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX21E1C038F3CE47BC8C44D8C91F4C674B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>62.645697771646525</X><Y>17.6</Y><Z>75.14116143644388</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF5F1C119F3E24432954B91AECDB85553">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>8</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-200.15634379605362</X><Y>4.0</Y><Z>86.1118127434079</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX93C361AEFD57449391A983A41DCD26E2">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-200.15634379605362</X><Y>6</Y><Z>86.1118127434079</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA4573477C8F54F75AAB46FD9CE4FD725">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-200.15634379605362</X><Y>9.6</Y><Z>86.1118127434079</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6A0B03D7CD8941668B7332FE5400397A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-200.15634379605362</X><Y>13.6</Y><Z>86.1118127434079</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1EC3BA5F174B4DCB9626E9495CD9594B">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>10</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-94.88045491948161</X><Y>5.0</Y><Z>-45.72909641561852</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXDE9313A17C514EF689B5238CE83D5AB4">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-94.88045491948161</X><Y>8</Y><Z>-45.72909641561852</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX43411012C3CD4D949C7E6D491AE38DE0">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-94.88045491948161</X><Y>11.6</Y><Z>-45.72909641561852</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX702DE9DC037E492DB3F1243C71465138">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-94.88045491948161</X><Y>15.2</Y><Z>-45.72909641561852</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX7B1BB95ECB444D88A140436A2FC15A0F">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>200.94955382588176</X><Y>6.5</Y><Z>16.7568973799938</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC4F864B25C564E799D1400E85342243D">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>200.94955382588176</X><Y>11</Y><Z>16.7568973799938</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE0F1D7A81B4E43DE853E3FF34BFF7607">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>200.94955382588176</X><Y>14.2</Y><Z>16.7568973799938</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1B4F686D8F354AC49C41841B65B31913">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>200.94955382588176</X><Y>17.0</Y><Z>16.7568973799938</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC604F9B4716543F398BB3198EAE60A46">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.83230922636656</X><Y>6.5</Y><Z>-165.83606373527414</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC9C7C5F3AF1F48099EA44584EF088025">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.83230922636656</X><Y>11</Y><Z>-165.83606373527414</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX7135BFD92CC04A129873216CB334410C">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.83230922636656</X><Y>14.2</Y><Z>-165.83606373527414</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX428BF8ABB7C841BCBE527660BC609819">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-109.83230922636656</X><Y>18.2</Y><Z>-165.83606373527414</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA25BAA9D70D54675B4378C8D55E23FBE">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>8</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>54.20828039879593</X><Y>4.0</Y><Z>-68.15725108831859</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX2F1BB1798B1B46C3BA78EAEFFEA923D3">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>54.20828039879593</X><Y>6</Y><Z>-68.15725108831859</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF6A11B2F65C64075ACE3C22F38487893">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>54.20828039879593</X><Y>8.8</Y><Z>-68.15725108831859</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC68D6EDB08BB47B4819672BE37553B81">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>54.20828039879593</X><Y>12.4</Y><Z>-68.15725108831859</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXCAD230C4A45244E5804693AD66BC00BD">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-116.70593291829573</X><Y>4.5</Y><Z>-149.33458271746653</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4B6ED1D2DAAE42C18671A681E0002F8B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-116.70593291829573</X><Y>7</Y><Z>-149.33458271746653</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX723061D5E1C94F47A32D2143F1FC1579">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-116.70593291829573</X><Y>9.8</Y><Z>-149.33458271746653</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX20F6CE176E28487EBC564FF75F457779">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-116.70593291829573</X><Y>13.0</Y><Z>-149.33458271746653</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX224D6C15E8644835845ABB670AE49C28">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>12</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-161.47447703073468</X><Y>6.0</Y><Z>-134.04238204632915</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1E0BC99D48B241B4B75C2FC8E6E03CBE">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-161.47447703073468</X><Y>10</Y><Z>-134.04238204632915</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1D0B035BC1F04C9486AFE932A1914F23">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-161.47447703073468</X><Y>14.0</Y><Z>-134.04238204632915</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX2B4907C998414D97A8D0852A8ED89BA8">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-161.47447703073468</X><Y>16.8</Y><Z>-134.04238204632915</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA52B23F583414FD2AA288972AAA12E1E">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-57.18543417935085</X><Y>6.5</Y><Z>-120.98761425226068</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXAF9B91F6B11A4EC3B914BB6ADD44B618">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-57.18543417935085</X><Y>11</Y><Z>-120.98761425226068</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXDDA3E3D5C981496CB7C496D704F22EC9">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-57.18543417935085</X><Y>13.8</Y><Z>-120.98761425226068</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX126560FE29D64AD89E87B2458E603436">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-57.18543417935085</X><Y>17.0</Y><Z>-120.98761425226068</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB5C192C884FD4BCEB70B9118198EFA09">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>10</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>126.96487233285127</X><Y>5.0</Y><Z>-29.317082502735637</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX417B50B8BBB14D94B9BEEE8A3A321164">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>126.96487233285127</X><Y>8</Y><Z>-29.317082502735637</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX64BCD2368FAD4A5AAEED82A3944FB3E6">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>126.96487233285127</X><Y>12.0</Y><Z>-29.317082502735637</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX8F67176266AB452F9E06213451DFD6A5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>126.96487233285127</X><Y>15.6</Y><Z>-29.317082502735637</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX156A70379AEE442483B183C9391FB123">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-58.524943547429494</X><Y>6.5</Y><Z>-57.77059959602207</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0E1F4D9749994E43B0C7994BE616BDD6">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-58.524943547429494</X><Y>11</Y><Z>-57.77059959602207</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6CAAF311E31C48BC8E8DAB2317FD4940">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-58.524943547429494</X><Y>15.0</Y><Z>-57.77059959602207</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX139E3BF13AA248E6A2557DDAC5E41C34">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-58.524943547429494</X><Y>17.4</Y><Z>-57.77059959602207</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4393206B3F6A4545976282132D9D210E">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-143.46702594849702</X><Y>4.5</Y><Z>91.68193944181698</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6A0517D5E99740AF85BCB7A3399703DA">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-143.46702594849702</X><Y>7</Y><Z>91.68193944181698</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX026BC29849CE4925BD66DD260E5DB46D">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-143.46702594849702</X><Y>9.4</Y><Z>91.68193944181698</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX104C2199105C475597633A4227676B93">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-143.46702594849702</X><Y>13.0</Y><Z>91.68193944181698</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX01EB282F8D6547CAADF1F30977EDE82F">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>8</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>113.64478439433395</X><Y>4.0</Y><Z>-58.01715831899169</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXBBBF336758644D788AB9CD83AAD67786">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>113.64478439433395</X><Y>6</Y><Z>-58.01715831899169</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF5FF22E612B94E239F88ED0BBCFF9773">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>113.64478439433395</X><Y>9.2</Y><Z>-58.01715831899169</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX1103FFD7FEB74030A64B5E0E68E9E396">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>113.64478439433395</X><Y>12.0</Y><Z>-58.01715831899169</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX80FC3CF90332423689C4E25002B68B44">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>141.7382233354306</X><Y>6.5</Y><Z>-114.6269867011659</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXAE27408C19874A91BD4C29C2BBF24BA5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>141.7382233354306</X><Y>11</Y><Z>-114.6269867011659</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFE9065C96F014CCA8474D478EAED4A56">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>141.7382233354306</X><Y>14.6</Y><Z>-114.6269867011659</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX69845545A71941B0A6F88147BC37D597">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>141.7382233354306</X><Y>17.4</Y><Z>-114.6269867011659</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC287E44552CE4F498E6CC3259CA28050">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>10</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.41521584166524</X><Y>5.0</Y><Z>161.69141937229307</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX33F4D62C26594E8C9D5217F87487034E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.41521584166524</X><Y>8</Y><Z>161.69141937229307</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX41C834C46FBC44D49CAC3FBAEFCFF5EF">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.41521584166524</X><Y>10.8</Y><Z>161.69141937229307</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA54EB2E6199F44A2A06D2536171480D9">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.41521584166524</X><Y>14.0</Y><Z>161.69141937229307</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXEB611A822F004D39A0D5D72691215CCE">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-113.43539316842158</X><Y>5.5</Y><Z>69.12886636810103</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6A811C44E41A454AB891DA58739075C9">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-113.43539316842158</X><Y>9</Y><Z>69.12886636810103</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX2219985F8D8946D1BFF86A5753A82CB5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-113.43539316842158</X><Y>12.2</Y><Z>69.12886636810103</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6C661831F06846369D2D62F9CDB02687">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-113.43539316842158</X><Y>16.2</Y><Z>69.12886636810103</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX689414095BE544C3A366259C3507EBAC">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>8</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>69.71687539653658</X><Y>4.0</Y><Z>-56.008494357615305</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXEF77352D8910482CB6EDFAAA0E3DB9C5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>69.71687539653658</X><Y>6</Y><Z>-56.008494357615305</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX10928DDE8FAC43AFB3EBF01261686675">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>69.71687539653658</X><Y>9.2</Y><Z>-56.008494357615305</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6C3A70C1220D4C4D8CC584E381A7149E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>69.71687539653658</X><Y>12.0</Y><Z>-56.008494357615305</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX060B988027E641B6831193E94B52C5E0">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-56.13423224155449</X><Y>4.5</Y><Z>174.4511870070041</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX379AD507011541B2AF9D4A25CA0E5C66">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-56.13423224155449</X><Y>7</Y><Z>174.4511870070041</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0408C068E6C042C6AF5F0B1CFD7FED9A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-56.13423224155449</X><Y>10.6</Y><Z>174.4511870070041</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA269EB768D974C188FDD9F33CE6A0965">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-56.13423224155449</X><Y>13.0</Y><Z>174.4511870070041</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX55E5CF8D1FB94F4DBFFD45708169BC22">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.16964954544883</X><Y>5.5</Y><Z>-26.1575079114405</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB35D089A759346459BDBC00D76B7BFA5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.16964954544883</X><Y>9</Y><Z>-26.1575079114405</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX408F54A2ACC64BB3BBAA6794E839A215">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.16964954544883</X><Y>11.8</Y><Z>-26.1575079114405</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX179D69E8DC984EFA89D7101386A8C765">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>75.16964954544883</X><Y>15.8</Y><Z>-26.1575079114405</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXD77FED2468CB4CB68F635574CFDFD313">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.683700187376147</X><Y>4.5</Y><Z>-120.83271893548019</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3F901DE528824DA6856FA759EB3E75F9">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.683700187376147</X><Y>7</Y><Z>-120.83271893548019</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC72AE61E569849CA805F3AAA09EB7623">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.683700187376147</X><Y>10.2</Y><Z>-120.83271893548019</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX84A980C72D574A63AEA3D9BF7D113053">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-14.683700187376147</X><Y>13.799999999999999</Y><Z>-120.83271893548019</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4D6BD9629B544967B17B656859CC0F8B">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>7.374371396183791</X><Y>4.5</Y><Z>-158.05192585244194</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX835B524111974171B10E6A5322B2C667">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>7.374371396183791</X><Y>7</Y><Z>-158.05192585244194</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE97C90FDB5664106ACC768FC3C5FDC1B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>7.374371396183791</X><Y>9.8</Y><Z>-158.05192585244194</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE92B0CBA10594548B4A2B4E0A0A76214">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>7.374371396183791</X><Y>12.600000000000001</Y><Z>-158.05192585244194</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX48E838295EBD43A08DA2C38CD9629A6C">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>194.72503743688281</X><Y>7.0</Y><Z>-88.99952576901198</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC45C9D9186B548F4AAFC7D2A2D09E98B">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>194.72503743688281</X><Y>12</Y><Z>-88.99952576901198</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX68A9FE06546D4963A138466A03036B59">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>194.72503743688281</X><Y>15.6</Y><Z>-88.99952576901198</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXD2643A9238874D628F572A0EC14CB486">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>194.72503743688281</X><Y>18.0</Y><Z>-88.99952576901198</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX5763DF6ACA484FCDACA6B239D1196370">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>9</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>99.9666543913334</X><Y>4.5</Y><Z>182.6683240201426</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXA3DB30A3F626401CA2196DC102C358D2">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>99.9666543913334</X><Y>7</Y><Z>182.6683240201426</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX95D0A24A5F624112B346D4708CF0C24D">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>99.9666543913334</X><Y>11.0</Y><Z>182.6683240201426</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB19A14E41EF74C6CBA2371EE590C0267">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>99.9666543913334</X><Y>15.0</Y><Z>182.6683240201426</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4022015C7E1A42E68BFC9F22F20283A1">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-32.99965275764755</X><Y>7.0</Y><Z>-111.59088887066515</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0D06EA984A384CD59449726628D686CB">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-32.99965275764755</X><Y>12</Y><Z>-111.59088887066515</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX36AA109E07714AD6881723697F704D62">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>8</X><Y>4.0</Y><Z>8</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-32.99965275764755</X><Y>15.2</Y><Z>-111.59088887066515</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXC5716689AF594CFA96036D87460790FB">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-32.99965275764755</X><Y>18.4</Y><Z>-111.59088887066515</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXF15D40BB3E75450F836542D25C0196D6">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-65.20552970125743</X><Y>7.0</Y><Z>-95.73061979680203</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4BBFB7035F694A65859B4DF1F094C5B3">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-65.20552970125743</X><Y>12</Y><Z>-95.73061979680203</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX36CFFF55DE3A4BD7BB2AACCAF7D0D623">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-65.20552970125743</X><Y>16.0</Y><Z>-95.73061979680203</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX75EFEF0806F44735B9CF9D473FFD9B57">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-65.20552970125743</X><Y>18.4</Y><Z>-95.73061979680203</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3C7A03D84BFE4B7C899CE00E7E8910EA">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>14</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.43845929567188</X><Y>7.0</Y><Z>-78.74270071585545</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX36AB9B7511994534BC5D7A2398FD7EBE">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.43845929567188</X><Y>12</Y><Z>-78.74270071585545</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE496022860E545079930411D5FBCE1D8">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.43845929567188</X><Y>16.0</Y><Z>-78.74270071585545</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE27C3724570E49EF9FCB0840EE7BDCEB">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>7</X><Y>3.5</Y><Z>7</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-64.43845929567188</X><Y>18.8</Y><Z>-78.74270071585545</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFBBB36F0643442A6A246800E54C25D14">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>11</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0.03187427779158086</X><Y>5.5</Y><Z>-154.00914871473265</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3F7C59E517294DE79417483A3712A68E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0.03187427779158086</X><Y>9</Y><Z>-154.00914871473265</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3669725F55C74EA9BA9DC766D82187C0">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0.03187427779158086</X><Y>12.6</Y><Z>-154.00914871473265</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX699324F1D09B4CBD80D43832F2A7A787">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>0.03187427779158086</X><Y>16.2</Y><Z>-154.00914871473265</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX446BC21A094E43379C9AB5C2E658C5BE">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>13</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-70.50057642006603</X><Y>6.5</Y><Z>-128.96660458380333</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXDABF5CA2DBDF4FDCB29ED9B5192A4A1A">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-70.50057642006603</X><Y>11</Y><Z>-128.96660458380333</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX6ED895B515584A09A203A984CDF93B17">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-70.50057642006603</X><Y>13.4</Y><Z>-128.96660458380333</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3273AE61FD76457093FBD28CC8FBF878">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>9</X><Y>4.5</Y><Z>9</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-70.50057642006603</X><Y>15.8</Y><Z>-128.96660458380333</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXE85F6B8720D74E6F9F844BB32BE3AD65">
+				<Properties>
+					<string name="Name">Trunk</string>
+					<Vector3 name="Size">
+						<X>2</X><Y>12</Y><Z>2</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-140.802350075196</X><Y>6.0</Y><Z>-48.77071625006317</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.4</R><G>0.25</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Wood</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXFBF633EEC2A04D4CA4B5C6EFCCA8E9A8">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-140.802350075196</X><Y>10</Y><Z>-48.77071625006317</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX4EE687193B464DA9AD0E59B7E0E9D82E">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>6</X><Y>3.0</Y><Z>6</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-140.802350075196</X><Y>12.4</Y><Z>-48.77071625006317</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBXB34B6B8BA0284CE4BEC547FC448868E5">
+				<Properties>
+					<string name="Name">Leaves</string>
+					<Vector3 name="Size">
+						<X>10</X><Y>5.0</Y><Z>10</Z>
+					</Vector3>
+					<Vector3 name="Position">
+						<X>-140.802350075196</X><Y>14.8</Y><Z>-48.77071625006317</Z>
+					</Vector3>
+					<bool name="Anchored">true</bool>
+					<Color3 name="Color3">
+						<R>0.1</R><G>0.4</G><B>0.1</B>
+					</Color3>
+					<string name="Material">Grass</string>
+					<string name="TopSurface">Smooth</string>
+					<string name="BottomSurface">Smooth</string>
+				</Properties>
+			</Item>
 		</Item>
 	</Item>
-	<Item class="Lighting" referent="RBXEE5E430637D2400092C1A3997F3FA683">
+	<Item class="Lighting" referent="RBX1EAE43BAF5BC443A9BBCBEA6A295BB7F">
 		<Properties>
 			<string name="Name">Lighting</string>
 			<Color3 name="Ambient">
-				<R>0.2</R><G>0.2</G><B>0.2</B>
+				<R>0.1</R><G>0.1</G><B>0.1</B>
 			</Color3>
-			<float name="Brightness">1.5</float>
-			<string name="TimeOfDay">17:30:00</string>
+			<float name="Brightness">1.2</float>
+			<string name="TimeOfDay">18:00:00</string>
 			<Color3 name="OutdoorAmbient">
-				<R>0.5</R><G>0.4</G><B>0.3</B>
+				<R>0.4</R><G>0.3</G><B>0.2</B>
 			</Color3>
-			<float name="ShadowSoftness">0.2</float>
+			<bool name="GlobalShadows">true</bool>
 		</Properties>
-		<Item class="BloomEffect" referent="RBXF41598C8D9314BE2A28CB2EFF38962DD">
+		<Item class="BlurEffect" referent="RBX5E7560654A454513A9A5E985E7C2114F">
+			<Properties>
+				<string name="Name">Blur</string>
+				<float name="Size">2</float>
+			</Properties>
+		</Item>
+		<Item class="BloomEffect" referent="RBX312689083D954DA491C232D18AE9E162">
 			<Properties>
 				<string name="Name">Bloom</string>
-				<float name="Intensity">0.4</float>
-				<float name="Size">24.0</float>
-				<float name="Threshold">0.8</float>
+				<float name="Intensity">0.3</float>
+				<float name="Size">20</float>
+			</Properties>
+		</Item>
+		<Item class="Atmosphere" referent="RBX5929C1921C50425593CB7F9F9AAFD1A4">
+			<Properties>
+				<string name="Name">Atmosphere</string>
+				<float name="Density">0.35</float>
+				<float name="Offset">0</float>
+				<Color3 name="Color">
+					<R>0.7</R><G>0.5</G><B>0.4</B>
+				</Color3>
+				<Color3 name="Decay">
+					<R>0.4</R><G>0.3</G><B>0.2</B>
+				</Color3>
+				<float name="Glare">0.5</float>
+				<float name="Haze">1.0</float>
 			</Properties>
 		</Item>
 	</Item>
-	<Item class="ServerScriptService" referent="RBX959D13C67D9D451CB3FF049FC726426D">
+	<Item class="ServerScriptService" referent="RBXE8CD3B97654147959E471F51871F67C8">
 		<Properties>
 			<string name="Name">ServerScriptService</string>
 		</Properties>
-		<Item class="Script" referent="RBXBA4C530AA5CF43109FB754385B59F660">
+		<Item class="Script" referent="RBX56172CF518E24821A33261EB64944BF3">
 			<Properties>
 				<string name="Name">MainGameScript</string>
 				<ProtectedString name="Source"><![CDATA[
@@ -193,10 +4315,10 @@ local Debris = game:GetService("Debris")
 
 -- Configuration
 local PASSIVE_GAIN = 1
-local ZONE_BONUS = 10
-local REBIRTH_BASE_COST = 100
-local THRONE_POSITION = Vector3.new(0, 5, 0)
-local ZONE_RADIUS = 15
+local ZONE_BONUS = 15
+local REBIRTH_BASE_COST = 200
+local THRONE_POSITION = Vector3.new(0, 15, 0)
+local ZONE_RADIUS = 25
 
 -- Remote Events
 local rebirthEvent = Instance.new("RemoteEvent")
@@ -210,19 +4332,31 @@ buyEvent.Parent = ReplicatedStorage
 -- King Status GUI Template
 local kingGuiTemplate = Instance.new("BillboardGui")
 kingGuiTemplate.Name = "KingOverhead"
-kingGuiTemplate.Size = UDim2.new(0, 200, 0, 50)
-kingGuiTemplate.StudsOffset = Vector3.new(0, 3, 0)
+kingGuiTemplate.Size = UDim2.new(0, 250, 0, 70)
+kingGuiTemplate.StudsOffset = Vector3.new(0, 4, 0)
 kingGuiTemplate.AlwaysOnTop = true
 
 local kingLabel = Instance.new("TextLabel")
 kingLabel.Parent = kingGuiTemplate
-kingLabel.Size = UDim2.new(1, 0, 1, 0)
+kingLabel.Size = UDim2.new(1, 0, 0.6, 0)
 kingLabel.BackgroundTransparency = 1
 kingLabel.Text = "👑 THE KING 👑"
 kingLabel.TextColor3 = Color3.fromRGB(255, 215, 0)
 kingLabel.TextStrokeTransparency = 0
 kingLabel.TextScaled = true
 kingLabel.Font = Enum.Font.FredokaOne
+
+local brainrotLabel = Instance.new("TextLabel")
+brainrotLabel.Name = "Value"
+brainrotLabel.Parent = kingGuiTemplate
+brainrotLabel.Size = UDim2.new(1, 0, 0.4, 0)
+brainrotLabel.Position = UDim2.new(0, 0, 0.6, 0)
+brainrotLabel.BackgroundTransparency = 1
+brainrotLabel.Text = "Generating Brainrot..."
+brainrotLabel.TextColor3 = Color3.fromRGB(255, 100, 100)
+brainrotLabel.TextStrokeTransparency = 0
+brainrotLabel.TextScaled = true
+brainrotLabel.Font = Enum.Font.GothamBold
 
 -- State
 local currentKing = nil
@@ -257,8 +4391,8 @@ Players.PlayerAdded:Connect(function(player)
             sword.Parent = player.Backpack
         end
 
-        -- Spawn Area (Offset from throne)
-        char:MoveTo(Vector3.new(0, 10, 40))
+        -- Spawn Area (Village Entrance)
+        char:MoveTo(Vector3.new(0, 5, 120))
     end)
 end)
 
@@ -307,7 +4441,9 @@ spawn(function()
         for _, player in pairs(Players:GetPlayers()) do
             if player:FindFirstChild("leaderstats") and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
                 local hrp = player.Character.HumanoidRootPart
-                local dist = (hrp.Position - THRONE_POSITION).Magnitude
+                -- 2D Distance (ignore height mostly)
+                local dist = Vector3.new(hrp.Position.X, 0, hrp.Position.Z) - Vector3.new(THRONE_POSITION.X, 0, THRONE_POSITION.Z)
+                dist = dist.Magnitude
 
                 -- Passive Gain
                 local mult = player.leaderstats.Rebirths.Value + 1
@@ -359,52 +4495,52 @@ end)
 			</Properties>
 		</Item>
 	</Item>
-	<Item class="ServerStorage" referent="RBX7AD8E4F8404D4CD6986CA25D4902A021">
+	<Item class="ServerStorage" referent="RBXD80D5BDD93E2477FA441C50430AED161">
 		<Properties>
 			<string name="Name">ServerStorage</string>
 		</Properties>
-		<Item class="Tool" referent="RBX28D2C45820B34E9F85B5247F12EA0875">
+		<Item class="Tool" referent="RBX7B115E16449148E98E06C09D391F7569">
 			<Properties>
 				<string name="Name">KingSword</string>
 				<bool name="CanBeDropped">false</bool>
 				<bool name="RequiresHandle">true</bool>
 			</Properties>
-			<Item class="Part" referent="RBXA75BA60832444379B57982B39BE1AD73">
+			<Item class="Part" referent="RBX67F84EB5F37247C89412D78D539728D6">
 				<Properties>
 					<string name="Name">Handle</string>
 					<Vector3 name="Size">
-						<X>0.5</X><Y>4</Y><Z>0.5</Z>
+						<X>0.4</X><Y>3.5</Y><Z>0.4</Z>
 					</Vector3>
 					<Color3 name="Color3">
-						<R>0.8</R><G>0.8</G><B>0.9</B>
+						<R>0</R><G>1</G><B>1</B>
 					</Color3>
 					<string name="Material">Neon</string>
 					<float name="Transparency">0.0</float>
 				</Properties>
 			</Item>
-			<Item class="Script" referent="RBXD455255A4CE94E83AE35C6AA0089868C">
+			<Item class="Script" referent="RBXA32B30E16A4847EFBE505C18945A83EF">
 				<Properties>
 					<string name="Name">SwordLogic</string>
 					<ProtectedString name="Source"><![CDATA[
 local tool = script.Parent
 local handle = tool:WaitForChild("Handle")
 
-local DAMAGE = 15
-local STEAL_AMOUNT = 10
-local COOLDOWN = 0.6
+local DAMAGE = 20
+local STEAL_AMOUNT = 15
+local COOLDOWN = 0.5
 local isSwinging = false
 local canAttack = true
 
 -- Particle Setup
 local emitter = Instance.new("ParticleEmitter")
 emitter.Parent = handle
-emitter.Texture = "rbxassetid://243098098" -- Sparkle texture
+emitter.Texture = "rbxassetid://292289455" -- Sparkle/Blood
 emitter.Color = ColorSequence.new(Color3.fromRGB(255, 0, 0))
 emitter.Rate = 0
-emitter.Speed = NumberRange.new(5, 10)
-emitter.Lifetime = NumberRange.new(0.5, 1)
+emitter.Speed = NumberRange.new(5, 8)
+emitter.Lifetime = NumberRange.new(0.5, 0.8)
 emitter.SpreadAngle = Vector2.new(360, 360)
-emitter.Enabled = true -- Controlled by Rate
+emitter.Enabled = true
 
 tool.Activated:Connect(function()
     if not canAttack then return end
@@ -412,11 +4548,11 @@ tool.Activated:Connect(function()
     isSwinging = true
 
     -- Visual Feedback
-    emitter:Emit(10)
+    emitter:Emit(15)
 
-    wait(0.3) -- Active hit window
+    wait(0.25) -- Active hit window
     isSwinging = false
-    wait(COOLDOWN - 0.3)
+    wait(COOLDOWN - 0.25)
     canAttack = true
 end)
 
@@ -453,7 +4589,7 @@ handle.Touched:Connect(function(hit)
                  -- Steal Effect
                  local highlight = Instance.new("Highlight")
                  highlight.Adornee = char
-                 highlight.FillColor = Color3.fromRGB(255, 0, 0)
+                 highlight.FillColor = Color3.fromRGB(200, 0, 0)
                  highlight.OutlineColor = Color3.fromRGB(0, 0, 0)
                  highlight.Parent = char
                  game:GetService("Debris"):AddItem(highlight, 0.3)
@@ -466,37 +4602,40 @@ end)
 			</Item>
 		</Item>
 	</Item>
-	<Item class="StarterGui" referent="RBX7DC09D43E4C24D229F35C975A8C9A7C4">
+	<Item class="StarterGui" referent="RBXF0900E9334D84B84B01C0256E504DDF5">
 		<Properties>
 			<string name="Name">StarterGui</string>
 		</Properties>
-		<Item class="ScreenGui" referent="RBX320CABBA0B3345E6A659375264B28F7A">
+		<Item class="ScreenGui" referent="RBXA607D4BB800A46CD88E2B62D3FEB4FEA">
 			<Properties>
 				<string name="Name">GameGui</string>
 			</Properties>
-			<Item class="Frame" referent="RBX3B1C16CE29754041ADD07F897A166E2B">
+			<Item class="Frame" referent="RBX4F58CBCBBAAE4CD8B14E1E99C6AA2862">
 				<Properties>
 					<string name="Name">MainFrame</string>
 					<UDim2 name="Size">
-						<XS>0.25</XS><XO>0</XO><YS>0.2</YS><YO>0</YO>
+						<XS>0.3</XS><XO>0</XO><YS>0.25</YS><YO>0</YO>
 					</UDim2>
 					<UDim2 name="Position">
-						<XS>0.02</XS><XO>0</XO><YS>0.78</YS><YO>0</YO>
+						<XS>0.02</XS><XO>0</XO><YS>0.73</YS><YO>0</YO>
 					</UDim2>
 					<Color3 name="BackgroundColor3">
-						<R>0.1</R><G>0.1</G><B>0.1</B>
+						<R>0</R><G>0</G><B>0</B>
 					</Color3>
-					<float name="BackgroundTransparency">0.3</float>
-					<int name="BorderSizePixel">2</int>
+					<float name="BackgroundTransparency">0.4</float>
+					<int name="BorderSizePixel">4</int>
+					<Color3 name="BorderColor3">
+						<R>1</R><G>0.8</G><B>0</B>
+					</Color3>
 				</Properties>
-				<Item class="TextLabel" referent="RBX91CC8CB11A77463191317FD42C572606">
+				<Item class="TextLabel" referent="RBXB06E0542805A4AF58D5CBC8296103DFB">
 					<Properties>
 						<string name="Name">StatsLabel</string>
 						<UDim2 name="Size">
-							<XS>1</XS><XO>0</XO><YS>0.7</YS><YO>0</YO>
+							<XS>1</XS><XO>0</XO><YS>0.6</YS><YO>0</YO>
 						</UDim2>
 						<UDim2 name="Position">
-							<XS>0</XS><XO>0</XO><YS>0</YS><YO>0</YO>
+							<XS>0</XS><XO>0</XO><YS>0.05</YS><YO>0</YO>
 						</UDim2>
 						<float name="BackgroundTransparency">1.0</float>
 						<Color3 name="TextColor3">
@@ -504,17 +4643,17 @@ end)
 						</Color3>
 						<bool name="TextScaled">true</bool>
 						<string name="Text">Loading...</string>
-						<token name="Font">18</token>
+						<token name="Font">19</token>
 					</Properties>
 				</Item>
-				<Item class="TextButton" referent="RBXA1571A35014D462FBF69614DF5BA0D93">
+				<Item class="TextButton" referent="RBXF440D45E060D40EFA12B533E5C9C932D">
 					<Properties>
 						<string name="Name">RebirthButton</string>
 						<UDim2 name="Size">
-							<XS>0.9</XS><XO>0</XO><YS>0.25</YS><YO>0</YO>
+							<XS>0.9</XS><XO>0</XO><YS>0.3</YS><YO>0</YO>
 						</UDim2>
 						<UDim2 name="Position">
-							<XS>0.05</XS><XO>0</XO><YS>0.7</YS><YO>0</YO>
+							<XS>0.05</XS><XO>0</XO><YS>0.65</YS><YO>0</YO>
 						</UDim2>
 						<Color3 name="BackgroundColor3">
 							<R>0.8</R><G>0</G><B>0</B>
@@ -523,81 +4662,86 @@ end)
 							<R>1</R><G>1</G><B>1</B>
 						</Color3>
 						<bool name="TextScaled">true</bool>
-						<string name="Text">REBIRTH (Reset Stats)</string>
-						<token name="Font">18</token>
+						<string name="Text">REBIRTH</string>
+						<token name="Font">19</token>
 					</Properties>
 				</Item>
 			</Item>
-			<Item class="Frame" referent="RBXC18C2A2621B1430B84BB62DDC9BA5A69">
+			<Item class="Frame" referent="RBX3AE8C22C11FF4C9D82CDF11E12E9A8AB">
 				<Properties>
 					<string name="Name">ShopFrame</string>
 					<UDim2 name="Size">
-						<XS>0.2</XS><XO>0</XO><YS>0.3</YS><YO>0</YO>
+						<XS>0.2</XS><XO>0</XO><YS>0.35</YS><YO>0</YO>
 					</UDim2>
 					<UDim2 name="Position">
-						<XS>0.78</XS><XO>0</XO><YS>0.4</YS><YO>0</YO>
+						<XS>0.78</XS><XO>0</XO><YS>0.35</YS><YO>0</YO>
 					</UDim2>
 					<Color3 name="BackgroundColor3">
-						<R>0.15</R><G>0.15</G><B>0.2</B>
+						<R>0</R><G>0</G><B>0</B>
 					</Color3>
-					<float name="BackgroundTransparency">0.1</float>
-					<int name="BorderSizePixel">2</int>
+					<float name="BackgroundTransparency">0.4</float>
+					<int name="BorderSizePixel">4</int>
+					<Color3 name="BorderColor3">
+						<R>0</R><G>0.5</G><B>1</B>
+					</Color3>
 				</Properties>
-				<Item class="TextLabel" referent="RBXEE7093B3C2EB413594BA88A14A16D56A">
+				<Item class="TextLabel" referent="RBXAD003589D34B4A11B16218C51B394820">
 					<Properties>
 						<string name="Name">Title</string>
 						<UDim2 name="Size">
-							<XS>1</XS><XO>0</XO><YS>0.2</YS><YO>0</YO>
+							<XS>1</XS><XO>0</XO><YS>0.15</YS><YO>0</YO>
 						</UDim2>
 						<float name="BackgroundTransparency">1.0</float>
-						<string name="Text">SHOP</string>
+						<string name="Text">⚡ ITEM SHOP ⚡</string>
 						<Color3 name="TextColor3">
-							<R>1</R><G>1</G><B>0</B>
+							<R>0</R><G>1</G><B>1</B>
 						</Color3>
 						<bool name="TextScaled">true</bool>
 						<token name="Font">19</token>
 					</Properties>
 				</Item>
-				<Item class="TextButton" referent="RBX15480520B0914A9DA34E82D66056A38C">
+				<Item class="TextButton" referent="RBX9F95B51659B64EA3B165DF2870DFB37D">
 					<Properties>
 						<string name="Name">BuySpeed</string>
 						<UDim2 name="Size">
-							<XS>0.9</XS><XO>0</XO><YS>0.3</YS><YO>0</YO>
+							<XS>0.9</XS><XO>0</XO><YS>0.35</YS><YO>0</YO>
 						</UDim2>
 						<UDim2 name="Position">
-							<XS>0.05</XS><XO>0</XO><YS>0.25</YS><YO>0</YO>
+							<XS>0.05</XS><XO>0</XO><YS>0.2</YS><YO>0</YO>
 						</UDim2>
 						<Color3 name="BackgroundColor3">
-							<R>0</R><G>0.5</G><B>0.8</B>
+							<R>0</R><G>0.3</G><B>0.6</B>
 						</Color3>
-						<string name="Text">Speed (+8) - 500 BR</string>
+						<string name="Text">Speed (+8)\n500 BR</string>
 						<Color3 name="TextColor3">
 							<R>1</R><G>1</G><B>1</B>
 						</Color3>
 						<bool name="TextScaled">true</bool>
+						<token name="Font">18</token>
 					</Properties>
 				</Item>
-				<Item class="TextButton" referent="RBX0C4F60BB26C34992B9B2D9880EEC93BC">
+				<Item class="TextButton" referent="RBX7E8003AAFA354BF28B20A5895523DABB">
 					<Properties>
 						<string name="Name">BuyJump</string>
 						<UDim2 name="Size">
-							<XS>0.9</XS><XO>0</XO><YS>0.3</YS><YO>0</YO>
+							<XS>0.9</XS><XO>0</XO><YS>0.35</YS><YO>0</YO>
 						</UDim2>
 						<UDim2 name="Position">
 							<XS>0.05</XS><XO>0</XO><YS>0.6</YS><YO>0</YO>
 						</UDim2>
 						<Color3 name="BackgroundColor3">
-							<R>0</R><G>0.5</G><B>0.8</B>
+							<R>0</R><G>0.3</G><B>0.6</B>
 						</Color3>
-						<string name="Text">Jump (+20) - 500 BR</string>
+						<string name="Text">Jump (+20)\n500 BR</string>
 						<Color3 name="TextColor3">
 							<R>1</R><G>1</G><B>1</B>
 						</Color3>
 						<bool name="TextScaled">true</bool>
+						<token name="Font">18</token>
 					</Properties>
 				</Item>
 			</Item>
-			<Item class="LocalScript" referent="RBX082B0B84ACF5402A8A32FD58A1298D5A">
+			<Item class="LocalScript" referent="RBXBF07FD077D274945A68947D5E6E046FA">
 				<Properties>
 					<string name="Name">GuiManager</string>
 					<ProtectedString name="Source"><![CDATA[
@@ -612,7 +4756,7 @@ local shopFrame = screenGui:WaitForChild("ShopFrame")
 local remoteRebirth = game.ReplicatedStorage:WaitForChild("RebirthEvent")
 local remoteBuy = game.ReplicatedStorage:WaitForChild("BuyEvent")
 
-local REBIRTH_BASE_COST = 100
+local REBIRTH_BASE_COST = 200
 
 -- Stats Loop
 game:GetService("RunService").RenderStepped:Connect(function()
@@ -621,12 +4765,14 @@ game:GetService("RunService").RenderStepped:Connect(function()
         local rebirths = player.leaderstats.Rebirths.Value
         local cost = REBIRTH_BASE_COST * (rebirths + 1)
 
-        statsLabel.Text = "🧠 Brainrot: " .. brainrot .. "\n🔄 Rebirths: " .. rebirths .. "\n💰 Rebirth Cost: " .. cost
+        statsLabel.Text = "🧠 BRAINROT: " .. brainrot .. "\n🔄 REBIRTHS: " .. rebirths .. "\n💰 COST: " .. cost
 
         if brainrot >= cost then
-            rebirthBtn.BackgroundColor3 = Color3.fromRGB(0, 200, 0)
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(0, 180, 0)
+            rebirthBtn.Text = "REBIRTH NOW!"
         else
-            rebirthBtn.BackgroundColor3 = Color3.fromRGB(200, 50, 50)
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(180, 50, 50)
+            rebirthBtn.Text = "NOT ENOUGH"
         end
     end
 end)
@@ -651,7 +4797,7 @@ end)
 			</Item>
 		</Item>
 	</Item>
-	<Item class="ReplicatedStorage" referent="RBX765ACBEEF68643ACA5F4A88F125E62C3">
+	<Item class="ReplicatedStorage" referent="RBX2D4DB642D7C742B3BB9DD87F1EEA250B">
 		<Properties>
 			<string name="Name">ReplicatedStorage</string>
 		</Properties>

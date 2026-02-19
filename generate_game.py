@@ -1,8 +1,10 @@
 import uuid
 import xml.sax.saxutils
 import math
+import random
 
-# --- Lua Scripts ---
+# --- Lua Scripts (Unchanged mostly, just game logic) ---
+# We keep the logic clean and consistent.
 
 MAIN_SCRIPT_LUA = """
 local Players = game:GetService("Players")
@@ -13,10 +15,10 @@ local Debris = game:GetService("Debris")
 
 -- Configuration
 local PASSIVE_GAIN = 1
-local ZONE_BONUS = 10
-local REBIRTH_BASE_COST = 100
-local THRONE_POSITION = Vector3.new(0, 5, 0)
-local ZONE_RADIUS = 15
+local ZONE_BONUS = 15
+local REBIRTH_BASE_COST = 200
+local THRONE_POSITION = Vector3.new(0, 15, 0)
+local ZONE_RADIUS = 25
 
 -- Remote Events
 local rebirthEvent = Instance.new("RemoteEvent")
@@ -30,19 +32,31 @@ buyEvent.Parent = ReplicatedStorage
 -- King Status GUI Template
 local kingGuiTemplate = Instance.new("BillboardGui")
 kingGuiTemplate.Name = "KingOverhead"
-kingGuiTemplate.Size = UDim2.new(0, 200, 0, 50)
-kingGuiTemplate.StudsOffset = Vector3.new(0, 3, 0)
+kingGuiTemplate.Size = UDim2.new(0, 250, 0, 70)
+kingGuiTemplate.StudsOffset = Vector3.new(0, 4, 0)
 kingGuiTemplate.AlwaysOnTop = true
 
 local kingLabel = Instance.new("TextLabel")
 kingLabel.Parent = kingGuiTemplate
-kingLabel.Size = UDim2.new(1, 0, 1, 0)
+kingLabel.Size = UDim2.new(1, 0, 0.6, 0)
 kingLabel.BackgroundTransparency = 1
 kingLabel.Text = "👑 THE KING 👑"
 kingLabel.TextColor3 = Color3.fromRGB(255, 215, 0)
 kingLabel.TextStrokeTransparency = 0
 kingLabel.TextScaled = true
 kingLabel.Font = Enum.Font.FredokaOne
+
+local brainrotLabel = Instance.new("TextLabel")
+brainrotLabel.Name = "Value"
+brainrotLabel.Parent = kingGuiTemplate
+brainrotLabel.Size = UDim2.new(1, 0, 0.4, 0)
+brainrotLabel.Position = UDim2.new(0, 0, 0.6, 0)
+brainrotLabel.BackgroundTransparency = 1
+brainrotLabel.Text = "Generating Brainrot..."
+brainrotLabel.TextColor3 = Color3.fromRGB(255, 100, 100)
+brainrotLabel.TextStrokeTransparency = 0
+brainrotLabel.TextScaled = true
+brainrotLabel.Font = Enum.Font.GothamBold
 
 -- State
 local currentKing = nil
@@ -77,8 +91,8 @@ Players.PlayerAdded:Connect(function(player)
             sword.Parent = player.Backpack
         end
 
-        -- Spawn Area (Offset from throne)
-        char:MoveTo(Vector3.new(0, 10, 40))
+        -- Spawn Area (Village Entrance)
+        char:MoveTo(Vector3.new(0, 5, 120))
     end)
 end)
 
@@ -127,7 +141,9 @@ spawn(function()
         for _, player in pairs(Players:GetPlayers()) do
             if player:FindFirstChild("leaderstats") and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
                 local hrp = player.Character.HumanoidRootPart
-                local dist = (hrp.Position - THRONE_POSITION).Magnitude
+                -- 2D Distance (ignore height mostly)
+                local dist = Vector3.new(hrp.Position.X, 0, hrp.Position.Z) - Vector3.new(THRONE_POSITION.X, 0, THRONE_POSITION.Z)
+                dist = dist.Magnitude
 
                 -- Passive Gain
                 local mult = player.leaderstats.Rebirths.Value + 1
@@ -181,22 +197,22 @@ SWORD_SCRIPT_LUA = """
 local tool = script.Parent
 local handle = tool:WaitForChild("Handle")
 
-local DAMAGE = 15
-local STEAL_AMOUNT = 10
-local COOLDOWN = 0.6
+local DAMAGE = 20
+local STEAL_AMOUNT = 15
+local COOLDOWN = 0.5
 local isSwinging = false
 local canAttack = true
 
 -- Particle Setup
 local emitter = Instance.new("ParticleEmitter")
 emitter.Parent = handle
-emitter.Texture = "rbxassetid://243098098" -- Sparkle texture
+emitter.Texture = "rbxassetid://292289455" -- Sparkle/Blood
 emitter.Color = ColorSequence.new(Color3.fromRGB(255, 0, 0))
 emitter.Rate = 0
-emitter.Speed = NumberRange.new(5, 10)
-emitter.Lifetime = NumberRange.new(0.5, 1)
+emitter.Speed = NumberRange.new(5, 8)
+emitter.Lifetime = NumberRange.new(0.5, 0.8)
 emitter.SpreadAngle = Vector2.new(360, 360)
-emitter.Enabled = true -- Controlled by Rate
+emitter.Enabled = true
 
 tool.Activated:Connect(function()
     if not canAttack then return end
@@ -204,11 +220,11 @@ tool.Activated:Connect(function()
     isSwinging = true
 
     -- Visual Feedback
-    emitter:Emit(10)
+    emitter:Emit(15)
 
-    wait(0.3) -- Active hit window
+    wait(0.25) -- Active hit window
     isSwinging = false
-    wait(COOLDOWN - 0.3)
+    wait(COOLDOWN - 0.25)
     canAttack = true
 end)
 
@@ -245,7 +261,7 @@ handle.Touched:Connect(function(hit)
                  -- Steal Effect
                  local highlight = Instance.new("Highlight")
                  highlight.Adornee = char
-                 highlight.FillColor = Color3.fromRGB(255, 0, 0)
+                 highlight.FillColor = Color3.fromRGB(200, 0, 0)
                  highlight.OutlineColor = Color3.fromRGB(0, 0, 0)
                  highlight.Parent = char
                  game:GetService("Debris"):AddItem(highlight, 0.3)
@@ -267,7 +283,7 @@ local shopFrame = screenGui:WaitForChild("ShopFrame")
 local remoteRebirth = game.ReplicatedStorage:WaitForChild("RebirthEvent")
 local remoteBuy = game.ReplicatedStorage:WaitForChild("BuyEvent")
 
-local REBIRTH_BASE_COST = 100
+local REBIRTH_BASE_COST = 200
 
 -- Stats Loop
 game:GetService("RunService").RenderStepped:Connect(function()
@@ -276,12 +292,14 @@ game:GetService("RunService").RenderStepped:Connect(function()
         local rebirths = player.leaderstats.Rebirths.Value
         local cost = REBIRTH_BASE_COST * (rebirths + 1)
 
-        statsLabel.Text = "🧠 Brainrot: " .. brainrot .. "\\n🔄 Rebirths: " .. rebirths .. "\\n💰 Rebirth Cost: " .. cost
+        statsLabel.Text = "🧠 BRAINROT: " .. brainrot .. "\\n🔄 REBIRTHS: " .. rebirths .. "\\n💰 COST: " .. cost
 
         if brainrot >= cost then
-            rebirthBtn.BackgroundColor3 = Color3.fromRGB(0, 200, 0)
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(0, 180, 0)
+            rebirthBtn.Text = "REBIRTH NOW!"
         else
-            rebirthBtn.BackgroundColor3 = Color3.fromRGB(200, 50, 50)
+            rebirthBtn.BackgroundColor3 = Color3.fromRGB(180, 50, 50)
+            rebirthBtn.Text = "NOT ENOUGH"
         end
     end
 end)
@@ -328,7 +346,6 @@ class RobloxItem:
         for prop_name, (prop_type, prop_value) in self.properties.items():
             if prop_type == "String":
                 if prop_name == "Source":
-                     # Simple CDATA wrapper for scripts
                      xml_str += f'{indent}\t\t<ProtectedString name="{prop_name}"><![CDATA[{prop_value}]]></ProtectedString>\n'
                 else:
                     xml_str += f'{indent}\t\t<string name="{prop_name}">{prop_value}</string>\n'
@@ -358,17 +375,84 @@ class RobloxItem:
                  xml_str += f'{indent}\t\t</UDim2>\n'
             elif prop_type == "Ref":
                 xml_str += f'{indent}\t\t<Ref name="{prop_name}">{prop_value}</Ref>\n'
-            elif prop_type == "Token": # For Enums
+            elif prop_type == "Token":
                 xml_str += f'{indent}\t\t<token name="{prop_name}">{prop_value}</token>\n'
 
         xml_str += f'{indent}\t</Properties>\n'
 
-        # Children
         for child in self.children:
             xml_str += child.to_xml(indent_level + 1)
 
         xml_str += f'{indent}</Item>\n'
         return xml_str
+
+# --- Map Generation Functions ---
+
+def create_block(name, size, pos, color, material, parent):
+    part = RobloxItem("Part", name, {
+        "Size": ("Vector3", size),
+        "Position": ("Vector3", pos),
+        "Anchored": ("Bool", True),
+        "Color3": ("Color3", color),
+        "Material": ("String", material),
+        "TopSurface": ("String", "Smooth"),
+        "BottomSurface": ("String", "Smooth")
+    })
+    parent.add_child(part)
+    return part
+
+def create_tower(parent, pos):
+    # Base
+    create_block("TowerBase", (15, 40, 15), pos, (0.3, 0.3, 0.3), "Cobblestone", parent)
+    # Battlements
+    top_y = pos[1] + 20 + 2 # pos is center, so height/2 + offset
+    # Top Platform
+    create_block("TowerTop", (17, 2, 17), (pos[0], top_y, pos[2]), (0.25, 0.25, 0.25), "Concrete", parent)
+    # Merlons (small blocks on top)
+    for dx in [-7, 0, 7]:
+        for dz in [-7, 0, 7]:
+            if dx == 0 and dz == 0: continue
+            create_block("Merlon", (2, 3, 2), (pos[0]+dx, top_y+2.5, pos[2]+dz), (0.2, 0.2, 0.2), "Concrete", parent)
+
+def create_tree(parent, pos):
+    # Trunk
+    trunk_h = random.randint(8, 14)
+    create_block("Trunk", (2, trunk_h, 2), (pos[0], trunk_h/2, pos[2]), (0.4, 0.25, 0.1), "Wood", parent)
+    # Leaves (2-3 blocks)
+    leaves_y = trunk_h - 2
+    for _ in range(3):
+        size = random.randint(6, 10)
+        create_block("Leaves", (size, size/2, size), (pos[0], leaves_y, pos[2]), (0.1, 0.4, 0.1), "Grass", parent)
+        leaves_y += size/2.5
+
+def create_house(parent, pos):
+    # Main Cube
+    create_block("HouseBody", (15, 12, 15), (pos[0], 6, pos[2]), (0.6, 0.5, 0.4), "WoodPlanks", parent)
+    # Roof (Pyramid approx with wedges? No, using Part for simplicity: Triangle Prism is WedgePart)
+    # Let's use a WedgePart
+    wedge1 = RobloxItem("WedgePart", "Roof1", {
+        "Size": ("Vector3", (15, 6, 7.5)), # X, Y, Z
+        "Position": ("Vector3", (pos[0], 12+3, pos[2] + 3.75)), # Offset Z
+        "Anchored": ("Bool", True),
+        "Color3": ("Color3", (0.3, 0.1, 0.1)),
+        "Material": ("String", "Slate"),
+        "Rotation": ("Vector3", (0, 0, 0)) # Default
+    })
+    # To make a proper roof we need 2 wedges back to back.
+    # Rotating via properties in XML without CFrame matrix is tricky if Rotation property isn't respected by studio loader directly same way.
+    # But usually <Vector3 name="Rotation"> works in modern serialized files.
+    wedge1.properties["Rotation"] = ("Vector3", (0, 0, 0))
+    parent.add_child(wedge1)
+
+    wedge2 = RobloxItem("WedgePart", "Roof2", {
+        "Size": ("Vector3", (15, 6, 7.5)),
+        "Position": ("Vector3", (pos[0], 12+3, pos[2] - 3.75)),
+        "Anchored": ("Bool", True),
+        "Color3": ("Color3", (0.3, 0.1, 0.1)),
+        "Material": ("String", "Slate"),
+        "Rotation": ("Vector3", (0, 180, 0)) # Rotate 180 Y
+    })
+    parent.add_child(wedge2)
 
 def generate_roblox_file():
     root_header = """<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
@@ -380,123 +464,109 @@ def generate_roblox_file():
         "FilteringEnabled": ("Bool", True)
     })
 
-    # Baseplate
-    baseplate = RobloxItem("Part", "Baseplate", {
-        "Size": ("Vector3", (200, 1, 200)),
-        "Position": ("Vector3", (0, -0.5, 0)),
+    # Baseplate (Terrain Ground)
+    baseplate = RobloxItem("Part", "Ground", {
+        "Size": ("Vector3", (500, 2, 500)),
+        "Position": ("Vector3", (0, -1, 0)),
         "Anchored": ("Bool", True),
         "Locked": ("Bool", True),
-        "Color3": ("Color3", (0.2, 0.4, 0.2)), # Grass Green
+        "Color3": ("Color3", (0.2, 0.35, 0.2)), # Darker Green
         "Material": ("String", "Grass")
     })
     workspace.add_child(baseplate)
 
-    # --- MAP GENERATION ---
+    # Folders
+    map_folder = RobloxItem("Folder", "Map")
+    workspace.add_child(map_folder)
 
-    # Castle Walls (Loop)
-    wall_size = 80
-    wall_height = 10
-    wall_thick = 2
+    # --- CASTLE WALLS & TOWERS ---
+    wall_len = 120
+    wall_h = 20
+    wall_thick = 4
 
-    # Four walls
-    wall_positions = [
-        ((0, wall_height/2, wall_size), (wall_size*2, wall_height, wall_thick)), # Back
-        ((0, wall_height/2, -wall_size), (wall_size*2, wall_height, wall_thick)), # Front
-        ((wall_size, wall_height/2, 0), (wall_thick, wall_height, wall_size*2)), # Right
-        ((-wall_size, wall_height/2, 0), (wall_thick, wall_height, wall_size*2)), # Left
-    ]
+    # Towers at corners (+/- 60, +/- 60)
+    create_tower(map_folder, (60, 20, 60))
+    create_tower(map_folder, (60, 20, -60))
+    create_tower(map_folder, (-60, 20, 60))
+    create_tower(map_folder, (-60, 20, -60))
 
-    for i, (pos, size) in enumerate(wall_positions):
-        wall = RobloxItem("Part", f"Wall_{i}", {
-            "Size": ("Vector3", size),
-            "Position": ("Vector3", pos),
-            "Anchored": ("Bool", True),
-            "Color3": ("Color3", (0.4, 0.4, 0.4)),
-            "Material": ("String", "Cobblestone")
-        })
-        workspace.add_child(wall)
+    # Walls
+    create_block("WallN", (wall_len, wall_h, wall_thick), (0, wall_h/2, 60), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
+    create_block("WallS", (wall_len, wall_h, wall_thick), (0, wall_h/2, -60), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
+    create_block("WallE", (wall_thick, wall_h, wall_len), (60, wall_h/2, 0), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
+    create_block("WallW", (wall_thick, wall_h, wall_len), (-60, wall_h/2, 0), (0.4, 0.4, 0.4), "Cobblestone", map_folder)
 
-    # Throne Area
-    throne_base = RobloxItem("Part", "ThroneBase", {
-        "Size": ("Vector3", (20, 2, 20)),
-        "Position": ("Vector3", (0, 1, 0)),
-        "Anchored": ("Bool", True),
-        "Color3": ("Color3", (0.3, 0.1, 0.1)),
-        "Material": ("String", "WoodPlanks")
-    })
-    workspace.add_child(throne_base)
+    # --- THRONE AREA (Central Hill) ---
+    # Create a stepped hill
+    create_block("Hill1", (50, 4, 50), (0, 2, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
+    create_block("Hill2", (40, 4, 40), (0, 6, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
+    create_block("Hill3", (30, 4, 30), (0, 10, 0), (0.25, 0.25, 0.25), "Slate", map_folder)
 
-    # Throne Model
-    throne_seat = RobloxItem("Part", "ThroneSeat", {
-        "Size": ("Vector3", (6, 2, 6)),
-        "Position": ("Vector3", (0, 3, 0)),
-        "Anchored": ("Bool", True),
-        "Color3": ("Color3", (1, 0.8, 0)), # Gold
-        "Material": ("String", "Metal")
-    })
-    workspace.add_child(throne_seat)
+    # Throne
+    create_block("ThroneSeat", (8, 3, 8), (0, 12+1.5, 0), (1, 0.8, 0), "Metal", map_folder)
+    create_block("ThroneBack", (8, 10, 2), (0, 12+5, 3), (0.5, 0, 0), "Fabric", map_folder)
 
-    throne_back = RobloxItem("Part", "ThroneBack", {
-        "Size": ("Vector3", (6, 8, 2)),
-        "Position": ("Vector3", (0, 7, 2)), # Back of the seat
-        "Anchored": ("Bool", True),
-        "Color3": ("Color3", (0.6, 0, 0)), # Red Velvet
-        "Material": ("String", "Fabric")
-    })
-    workspace.add_child(throne_back)
+    # Carpet
+    create_block("Carpet", (6, 0.2, 40), (0, 12.1, 15), (0.6, 0, 0), "Fabric", map_folder)
 
-    # Zone Marker (Visual)
-    zone_marker = RobloxItem("Part", "ZoneMarker", {
-        "Size": ("Vector3", (30, 0.2, 30)),
-        "Position": ("Vector3", (0, 2.1, 0)),
-        "Anchored": ("Bool", True),
-        "CanCollide": ("Bool", False),
-        "Transparency": ("Float", 0.5),
-        "Color3": ("Color3", (1, 0.84, 0)),
-        "Material": ("String", "Neon"),
-        "Shape": ("String", "Cylinder")
-    })
-    # Cylinder rotation is weird, let's just accept it might be rotated wrong or just use a block if lazy.
-    # Actually Cylinder lies on X axis. To make it a flat disc on the ground, we need to rotate it 90 deg on Z.
-    # But we can't easily set Rotation (CFrame) in simple XML properties without full Matrix.
-    # So we use a Block for the marker to be safe.
-    zone_marker.properties["Shape"] = ("String", "Block")
-    workspace.add_child(zone_marker)
+    # --- VILLAGE (Outside Walls) ---
+    # Generate houses randomly outside
+    for _ in range(8):
+        # Random pos outside 70 radius, inside 200
+        angle = random.uniform(0, 6.28)
+        dist = random.uniform(80, 180)
+        x = math.cos(angle) * dist
+        z = math.sin(angle) * dist
+        create_house(map_folder, (x, 0, z))
 
+    # --- FOREST ---
+    for _ in range(40):
+        angle = random.uniform(0, 6.28)
+        dist = random.uniform(70, 220)
+        x = math.cos(angle) * dist
+        z = math.sin(angle) * dist
+        create_tree(map_folder, (x, 0, z))
 
-    # 2. Lighting (Atmospheric)
+    # --- LIGHTING ---
     lighting = RobloxItem("Lighting", properties={
-        "Ambient": ("Color3", (0.2, 0.2, 0.2)),
-        "Brightness": ("Float", 1.5),
-        "TimeOfDay": ("String", "17:30:00"), # Sunset/Dusk
-        "OutdoorAmbient": ("Color3", (0.5, 0.4, 0.3)),
-        "ShadowSoftness": ("Float", 0.2)
+        "Ambient": ("Color3", (0.1, 0.1, 0.1)),
+        "Brightness": ("Float", 1.2),
+        "TimeOfDay": ("String", "18:00:00"), # Sunset
+        "OutdoorAmbient": ("Color3", (0.4, 0.3, 0.2)),
+        "GlobalShadows": ("Bool", True)
     })
 
-    bloom = RobloxItem("BloomEffect", "Bloom", {
-        "Intensity": ("Float", 0.4),
-        "Size": ("Float", 24.0),
-        "Threshold": ("Float", 0.8)
+    blur = RobloxItem("BlurEffect", "Blur", {"Size": ("Float", 2)})
+    bloom = RobloxItem("BloomEffect", "Bloom", {"Intensity": ("Float", 0.3), "Size": ("Float", 20)})
+    atm = RobloxItem("Atmosphere", "Atmosphere", {
+        "Density": ("Float", 0.35),
+        "Offset": ("Float", 0),
+        "Color": ("Color3", (0.7, 0.5, 0.4)),
+        "Decay": ("Color3", (0.4, 0.3, 0.2)),
+        "Glare": ("Float", 0.5),
+        "Haze": ("Float", 1.0)
     })
+
+    lighting.add_child(blur)
     lighting.add_child(bloom)
+    lighting.add_child(atm)
 
-    # 3. ServerScriptService
+    # 3. Services
     sss = RobloxItem("ServerScriptService")
     main_script = RobloxItem("Script", "MainGameScript", {
         "Source": ("String", MAIN_SCRIPT_LUA)
     })
     sss.add_child(main_script)
 
-    # 4. ServerStorage
     ss = RobloxItem("ServerStorage")
     sword = RobloxItem("Tool", "KingSword", {
         "CanBeDropped": ("Bool", False),
         "RequiresHandle": ("Bool", True)
     })
     handle = RobloxItem("Part", "Handle", {
-        "Size": ("Vector3", (0.5, 4, 0.5)),
-        "Color3": ("Color3", (0.8, 0.8, 0.9)),
-        "Material": ("String", "Neon"), # Glowing sword
+        "Size": ("Vector3", (0.4, 3.5, 0.4)),
+        "Color3": ("Color3", (0, 1, 1)), # Cyan Neon Sword
+        "Material": ("String", "Neon"),
         "Transparency": ("Float", 0.0)
     })
     sword_script = RobloxItem("Script", "SwordLogic", {
@@ -506,76 +576,78 @@ def generate_roblox_file():
     sword.add_child(sword_script)
     ss.add_child(sword)
 
-    # 5. StarterGui
     starter_gui = RobloxItem("StarterGui")
     screen_gui = RobloxItem("ScreenGui", "GameGui")
 
-    # Main Stats Frame
+    # --- GUI DEFINITIONS (Same as before but cleaner structure if needed) ---
     main_frame = RobloxItem("Frame", "MainFrame", {
-        "Size": ("UDim2", (0.25, 0, 0.2, 0)),
-        "Position": ("UDim2", (0.02, 0, 0.78, 0)),
-        "BackgroundColor3": ("Color3", (0.1, 0.1, 0.1)),
-        "BackgroundTransparency": ("Float", 0.3),
-        "BorderSizePixel": ("Int", 2)
+        "Size": ("UDim2", (0.3, 0, 0.25, 0)),
+        "Position": ("UDim2", (0.02, 0, 0.73, 0)),
+        "BackgroundColor3": ("Color3", (0, 0, 0)),
+        "BackgroundTransparency": ("Float", 0.4),
+        "BorderSizePixel": ("Int", 4),
+        "BorderColor3": ("Color3", (1, 0.8, 0))
     })
 
     stats_label = RobloxItem("TextLabel", "StatsLabel", {
-        "Size": ("UDim2", (1, 0, 0.7, 0)),
-        "Position": ("UDim2", (0, 0, 0, 0)),
+        "Size": ("UDim2", (1, 0, 0.6, 0)),
+        "Position": ("UDim2", (0, 0, 0.05, 0)),
         "BackgroundTransparency": ("Float", 1.0),
         "TextColor3": ("Color3", (1, 1, 1)),
         "TextScaled": ("Bool", True),
         "Text": ("String", "Loading..."),
-        "Font": ("Token", 18) # GothamBold
+        "Font": ("Token", 19) # GothamBlack
     })
 
     rebirth_btn = RobloxItem("TextButton", "RebirthButton", {
-        "Size": ("UDim2", (0.9, 0, 0.25, 0)),
-        "Position": ("UDim2", (0.05, 0, 0.7, 0)),
+        "Size": ("UDim2", (0.9, 0, 0.3, 0)),
+        "Position": ("UDim2", (0.05, 0, 0.65, 0)),
         "BackgroundColor3": ("Color3", (0.8, 0, 0)),
         "TextColor3": ("Color3", (1, 1, 1)),
         "TextScaled": ("Bool", True),
-        "Text": ("String", "REBIRTH (Reset Stats)"),
-        "Font": ("Token", 18)
+        "Text": ("String", "REBIRTH"),
+        "Font": ("Token", 19)
     })
 
     main_frame.add_child(stats_label)
     main_frame.add_child(rebirth_btn)
 
-    # Shop Frame
     shop_frame = RobloxItem("Frame", "ShopFrame", {
-        "Size": ("UDim2", (0.2, 0, 0.3, 0)),
-        "Position": ("UDim2", (0.78, 0, 0.4, 0)),
-        "BackgroundColor3": ("Color3", (0.15, 0.15, 0.2)),
-        "BackgroundTransparency": ("Float", 0.1),
-        "BorderSizePixel": ("Int", 2)
+        "Size": ("UDim2", (0.2, 0, 0.35, 0)),
+        "Position": ("UDim2", (0.78, 0, 0.35, 0)),
+        "BackgroundColor3": ("Color3", (0, 0, 0)),
+        "BackgroundTransparency": ("Float", 0.4),
+        "BorderSizePixel": ("Int", 4),
+        "BorderColor3": ("Color3", (0, 0.5, 1))
     })
 
     shop_title = RobloxItem("TextLabel", "Title", {
-        "Size": ("UDim2", (1, 0, 0.2, 0)),
+        "Size": ("UDim2", (1, 0, 0.15, 0)),
         "BackgroundTransparency": ("Float", 1.0),
-        "Text": ("String", "SHOP"),
-        "TextColor3": ("Color3", (1, 1, 0)),
+        "Text": ("String", "⚡ ITEM SHOP ⚡"),
+        "TextColor3": ("Color3", (0, 1, 1)),
         "TextScaled": ("Bool", True),
-        "Font": ("Token", 19) # GothamBlack
+        "Font": ("Token", 19)
     })
 
     buy_speed = RobloxItem("TextButton", "BuySpeed", {
-        "Size": ("UDim2", (0.9, 0, 0.3, 0)),
-        "Position": ("UDim2", (0.05, 0, 0.25, 0)),
-        "BackgroundColor3": ("Color3", (0, 0.5, 0.8)),
-        "Text": ("String", "Speed (+8) - 500 BR"),
+        "Size": ("UDim2", (0.9, 0, 0.35, 0)),
+        "Position": ("UDim2", (0.05, 0, 0.2, 0)),
+        "BackgroundColor3": ("Color3", (0, 0.3, 0.6)),
+        "Text": ("String", "Speed (+8)\\n500 BR"),
         "TextColor3": ("Color3", (1, 1, 1)),
-        "TextScaled": ("Bool", True)
+        "TextScaled": ("Bool", True),
+        "Font": ("Token", 18)
     })
 
     buy_jump = RobloxItem("TextButton", "BuyJump", {
-        "Size": ("UDim2", (0.9, 0, 0.3, 0)),
+        "Size": ("UDim2", (0.9, 0, 0.35, 0)),
         "Position": ("UDim2", (0.05, 0, 0.6, 0)),
-        "BackgroundColor3": ("Color3", (0, 0.5, 0.8)),
-        "Text": ("String", "Jump (+20) - 500 BR"),
+        "BackgroundColor3": ("Color3", (0, 0.3, 0.6)),
+        "Text": ("String", "Jump (+20)\\n500 BR"),
         "TextColor3": ("Color3", (1, 1, 1)),
-        "TextScaled": ("Bool", True)
+        "TextScaled": ("Bool", True),
+        "Font": ("Token", 18)
     })
 
     shop_frame.add_child(shop_title)
@@ -591,13 +663,10 @@ def generate_roblox_file():
     screen_gui.add_child(local_script)
     starter_gui.add_child(screen_gui)
 
-    # 6. ReplicatedStorage
     rep_storage = RobloxItem("ReplicatedStorage")
 
-    # Combine all
     items = [workspace, lighting, sss, ss, starter_gui, rep_storage]
 
-    # Write File
     with open("MedievalBrainrot.rbxlx", "w", encoding="utf-8") as f:
         f.write(root_header + "\n")
         for item in items:
